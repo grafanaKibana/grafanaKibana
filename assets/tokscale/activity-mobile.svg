@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width='100%' height="100%" role="img" aria-labelledby="title desc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
   <title id="title">Tokscale token usage</title>
-  <desc id="desc">60,253,135,829 lifetime tokens. Estimated cost $36,990. All-time cost rank #520. Daily tokens from May 29, 2026 to Nov 28, 2026, with 165 active days. Weeks start on Sunday. Updated Nov 19, 2026 UTC.</desc>
+  <desc id="desc">60,253,135,829 lifetime tokens. Estimated cost $36,990. All-time cost rank #520. Daily tokens from May 30, 2026 to Nov 29, 2026, with 164 active days. Weeks start on Sunday. Updated Nov 19, 2026 UTC.</desc>
   <rect width="100%" height="100%" fill="#ffffff"/>
   <rect width="100%" height="59" fill="#f6f8fa"/>
   <line x2="100%" y1="59" y2="59" stroke="#d1d9e0"/>
@@ -20,15 +20,14 @@
   <text fill="#1f2328" x="100%" dx="-78" text-anchor="end" y="43" font-size="16" font-weight="600">$36,990</text><text fill="#59636e" x="100%" dx="-16" text-anchor="end" y="21" font-size="12">Cost rank</text>
   <text fill="#1f2328" x="100%" dx="-16" text-anchor="end" y="43" font-size="16" font-weight="600">#520</text>
   <text fill="#1f2328" x="16" y="80" font-size="14" font-weight="600">Daily tokens</text>
-  <text fill="#59636e" x="100%" dx="-16" y="80" text-anchor="end" font-size="12">165 active days</text>
-  <text fill="#59636e" x="3.704%" dx="14.815" y="97" font-size="12">Jun</text>
-<text fill="#59636e" x="18.519%" dx="10.074" y="97" font-size="12">Jul</text>
-<text fill="#59636e" x="33.333%" dx="5.333" y="97" font-size="12">Aug</text>
-<text fill="#59636e" x="51.852%" dx="-0.593" y="97" font-size="12">Sep</text>
-<text fill="#59636e" x="66.667%" dx="-5.333" y="97" font-size="12">Oct</text>
-<text fill="#59636e" x="85.185%" dx="-11.259" y="97" font-size="12">Nov</text>
-<defs><pattern id="weeks" width="1" height="1" viewBox="0 0 270 70" preserveAspectRatio="xMinYMin meet">
-<rect class="d1" x="0" y="50" width="8" height="8" fill="#c4ddac"/>
+  <text fill="#59636e" x="100%" dx="-16" y="80" text-anchor="end" font-size="12">164 active days</text>
+  <text fill="#59636e" x="3.571%" dx="14.857" y="97" font-size="12">Jun</text>
+<text fill="#59636e" x="17.857%" dx="10.286" y="97" font-size="12">Jul</text>
+<text fill="#59636e" x="32.143%" dx="5.714" y="97" font-size="12">Aug</text>
+<text fill="#59636e" x="50%" dx="0" y="97" font-size="12">Sep</text>
+<text fill="#59636e" x="64.286%" dx="-4.571" y="97" font-size="12">Oct</text>
+<text fill="#59636e" x="82.143%" dx="-10.286" y="97" font-size="12">Nov</text>
+<defs><pattern id="weeks" width="1" height="1" viewBox="0 0 280 70" preserveAspectRatio="xMinYMin meet">
 <rect class="d1" x="0" y="60" width="8" height="8" fill="#c4ddac"/>
 <rect class="d0" x="10" y="0" width="8" height="8" fill="#e9edf1"/>
 <rect class="d1" x="10" y="10" width="8" height="8" fill="#c4ddac"/>
@@ -212,6 +211,7 @@
 <rect class="d0" x="260" y="40" width="8" height="8" fill="#e9edf1"/>
 <rect class="d0" x="260" y="50" width="8" height="8" fill="#e9edf1"/>
 <rect class="d0" x="260" y="60" width="8" height="8" fill="#e9edf1"/>
+<rect class="d0" x="270" y="0" width="8" height="8" fill="#e9edf1"/>
 </pattern></defs>
 <rect x="16" y="104" width="calc(100% - 32px)" height="175" fill="url(#weeks)"/>
   <g transform="translate(0 -29)"><svg y="100%" width="100%" height="24" fill="#59636e" font-size="12">
