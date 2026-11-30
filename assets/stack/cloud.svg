@@ -14,7 +14,7 @@
     :is(#wide-light, #wide-dark, #paired-light, #paired-dark):target ~ foreignObject .frame { padding-left: 5px; }
     .panel {
       height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 9px 10px;
-      border: 1px solid #d1d9e0; background: #f6f8fa; color: #1f2328;
+      border: 1px solid #d1d9e0; border-radius: 6px; background: #f6f8fa; color: #1f2328;
       font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     }
     h3 { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; }
@@ -25,7 +25,7 @@
       height: 32px; display: flex; flex: 1 1 0; min-width: max-content;
       align-items: center; justify-content: center; gap: 4px; padding-inline: 4px;
       font-size: 14px; line-height: 21px; font-weight: 500; white-space: nowrap;
-      background: #fff; border: 1px solid color-mix(in srgb, var(--edge) 18%, #e9edf1);
+      background: #fff; border: 1px solid color-mix(in srgb, var(--edge) 18%, #e9edf1); border-radius: 6px;
     }
     .row-break { display: none; }
     :is(#wide-light, #wide-dark):target ~ foreignObject .break-wide,

@@ -204,7 +204,7 @@ internal static class Tokscale
             ? $"""<tspan class="expanded">Updated </tspan>{date:MMM d}<tspan class="expanded">, {date:yyyy}</tspan>"""
             : stamp;
         string legend = string.Concat(palette.Cells.Select((color, i) =>
-            $"""<rect class="d{i}" x="{i * 12}" y="4" width="9" height="9" fill="{color}"/>"""));
+            $"""<rect class="d{i}" x="{i * 12}" y="4" width="9" height="9" rx="2" fill="{color}"/>"""));
         string compactStyles = mobile ? """
             <style>
               .expanded, .metric-long { display: none }
@@ -222,6 +222,8 @@ internal static class Tokscale
             <svg xmlns="http://www.w3.org/2000/svg" {{viewport}} height="{{height}}" role="img" aria-labelledby="title desc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
               <title id="title">Tokscale token usage</title>
               <desc id="desc">{{description}}</desc>
+              <defs><clipPath id="card"><rect width="100%" height="100%" rx="6"/></clipPath></defs>
+              <g clip-path="url(#card)">
               <rect width="100%" height="100%" fill="{{palette.Canvas}}"/>
               <rect width="100%" height="{{summaryHeight}}" fill="{{palette.Surface}}"/>
               <line x2="100%" y1="{{summaryHeight}}" y2="{{summaryHeight}}" stroke="{{palette.Border}}"/>
@@ -237,7 +239,8 @@ internal static class Tokscale
                 <text x="{{stampX}}" y="13" text-anchor="{{dateAnchor}}">{{stampText}}</text>
                 <text fill="{{palette.Ink}}" x="{{right}}"{{rightInset}} y="13" text-anchor="end">Tokscale ↗</text>
               </svg></g>
-              <rect width="100%" height="100%" fill="none" stroke="{{palette.Border}}" stroke-width="2"/>
+              </g>
+              <rect x=".5" y=".5" width="calc(100% - 1px)" height="calc(100% - 1px)" rx="5.5" fill="none" stroke="{{palette.Border}}"/>
             </svg>
 
             """;
@@ -301,7 +304,7 @@ internal static class Tokscale
                 long value = daily.GetValueOrDefault(date);
                 int level = value == 0 ? 0 : 1 + cuts.Count(cut => value > cut);
                 double y = mobile ? 10 * weekday : top + weekday * step;
-                cells.AppendLine($"""<rect class="d{level}" x="{cellX}" y="{y:0.##}" width="{side:0.##}" height="{side:0.##}" fill="{palette.Cells[level]}"/>""");
+                cells.AppendLine($"""<rect class="d{level}" x="{cellX}" y="{y:0.##}" width="{side:0.##}" height="{side:0.##}" rx="2" fill="{palette.Cells[level]}"/>""");
             }
 
             if (!mobile)
