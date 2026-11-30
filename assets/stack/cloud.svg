@@ -18,41 +18,68 @@
       font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     }
     h3 { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; }
-    .badges {
-      flex: 1; display: flex; flex-wrap: wrap; column-gap: 4px; align-content: space-between;
-    }
+    .badges { flex: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; align-content: start; }
     .badge {
-      height: 32px; display: flex; flex: 1 1 0; min-width: max-content;
-      align-items: center; justify-content: center; gap: 4px; padding-inline: 4px;
-      font-size: 14px; line-height: 21px; font-weight: 500; white-space: nowrap;
-      background: #fff; border: 1px solid color-mix(in srgb, var(--edge) 18%, #e9edf1); border-radius: 6px;
+      height: 32px; display: flex; min-width: 0; grid-column: span 12;
+      align-items: center; justify-content: center; gap: 4px; padding-inline: 10px;
+      font-size: 12px; line-height: 18px; font-weight: 500; white-space: nowrap;
+      color: color-mix(in srgb, var(--edge) 62%, #000000); background: color-mix(in srgb, var(--edge) 12%, #ffffff);
+      border: 1px solid transparent; border-radius: 2em;
     }
-    .row-break { display: none; }
-    :is(#wide-light, #wide-dark):target ~ foreignObject .break-wide,
-    :is(#paired-light, #paired-dark):target ~ foreignObject .break-paired,
-    :is(#stacked-light, #stacked-dark):target ~ foreignObject .break-stacked,
-    :is(#phone-light, #phone-dark):target ~ foreignObject .break-phone {
-      display: block; flex: 0 0 100%; height: 0;
-    }
-    @media (max-width: 305px) {
-      .badge { gap: 2px; padding-inline: 2px; }
-      .badge > svg { width: 12px; }
-    }
-    @media (max-width: 250px) {
-      .panel { padding-inline: 6px; }
-      .badge { font-size: 13px; }
-    }
-    .badge svg { flex: none; color: var(--icon); }
+    @media (max-width: 250px) { .panel { padding-inline: 6px; } }
+    .badge svg { flex: none; width: 12px; height: 12px; color: var(--icon); }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .panel { color: #e6edf3; background: #151b23; border-color: #30363d; }
-    :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge { background: #0d1117; border-color: color-mix(in srgb, var(--edge-dark) 18%, #212830); }
+    :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge { color: color-mix(in srgb, var(--edge-dark) 60%, #ffffff); background: color-mix(in srgb, var(--edge-dark) 20%, #0d1117); }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge svg { color: var(--icon-dark); }
+    /* Without a layout fragment, use the wide grid. */
+    .badge:nth-of-type(1) { order: 0; grid-column: span 4; }
+    .badge:nth-of-type(2) { order: 1; grid-column: span 4; }
+    .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    /* wide: rows of 3 + 4 */
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 4; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 4; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    /* paired: rows of 2 + 3 + 2 */
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 6; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 6; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 4; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 4; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 6; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 6; }
+    @media (max-width: 329px) { :is(#paired-light, #paired-dark):target ~ foreignObject .badge { padding-inline: 5px; } }
+    /* stacked: rows of 4 + 3 */
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 1; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 2; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 3; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 4; grid-column: span 4; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 4; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 4; }
+    /* phone: rows of 2 + 3 + 2 */
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 4; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 4; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 6; }
+    @media (max-width: 277px) { :is(#phone-light, #phone-dark):target ~ foreignObject .badge { padding-inline: 5px; } }
   </style>
   <defs>
     <symbol id="ri-vscazure" viewBox="9 6 12 12">
       <path fill="currentColor" d="M15.4 13.7 11.4 1.7A1 1 0 0 0 10.4 1H5.6A1 1 0 0 0 4.6 1.7L.7 13.7A1 1 0 0 0 1.6 15H4.6A1 1 0 0 0 5.5 14.3L6.1 12.5 9.1 14.8 9.7 15H14.4A1 1 0 0 0 15.4 13.7M9.8 14.3H9.6L3.9 10H6.8V9.7L7.9 7.3 10 13.9A.3.3 0 0 1 9.8 14.3M14.4 14.3H10.7V13.7L6.7 1.7H10.4L10.7 1.9 14.7 14z" transform="matrix(.75 0 0 .75 9 6)"/>
     </symbol>
     <symbol id="ri-faaws" viewBox="9 6 12 12">
-      <path fill="currentColor" d="M180.4 203C179.7 225.7 191 235.7 191.3 242A8 8 0 0 1 187.2 248.4L174.4 257.3A11 11 0 0 1 168.8 259.3C168.3 259.1 160.6 261 148.3 233.5A79 79 0 0 1 85.7 263.1C69.4 263.9 25.3 253.8 27.5 206.8 26 168.6 61.6 144.8 98.5 146.8 105.5 146.8 120 147.2 145.5 153V137.4C148.2 111 130.8 90.4 100.7 93.5 98.3 93.5 81.3 93 54.8 103.6 47.5 107 46.5 106.5 44.1 106.5 36.7 106.5 39.7 85 41 82.3 46.3 75.9 77 63.9 107.1 64A77 77 0 0 1 162.8 81.4 70 70 0 0 1 180.4 133.7zM94 235.4C126.4 234.9 140 215.4 143.3 204.9 145.7 195 145.3 188.5 145.3 177.5 135.7 175.2 121.7 172.7 105.8 172.7 90.6 171.5 63 178.3 64 204.9A27.8 27.8 0 0 0 94 235.4M265 258.4C257 259.3 253.3 253.7 252.1 248.2L202.4 83.4Q201 79.2 200.5 74.8A4.6 4.6 0 0 1 204.4 69.6H226.6C235.4 68.7 238.3 75.6 239.2 80L274.9 220.8 308 80C308.5 76.7 311 68.9 320.7 69.7H338C340.2 69.6 349.1 69.2 350.7 80.1L384 222.7 421 80.1C421.5 77.9 423.7 68.7 433.7 69.7H453.4C454.2 69.6 459.5 69 458.6 78.3 458.2 80.2 462 67.6 406 248.3 404.7 253.6 401 259.2 393.2 258.5H374.5C363.5 259.7 362 248.9 361.8 247.8L328.7 110.7 295.9 247.7C295.7 248.7 294.2 259.6 283.2 258.4zM538.3 264.2C532.5 264 504.4 263.8 481 251.8A13 13 0 0 1 473.2 239.8V229.2C473.2 220.7 479.4 222.2 482 223.2 492 227.3 498.6 230.4 511 232.8 547.5 240.4 563.6 230.5 567.6 228.4A23 23 0 0 0 572.8 193.4C562.3 184.6 557.3 184.3 519.7 172.4 515.1 171.1 476 158.8 475.9 120.1 475.3 91.8 501 63.9 545.4 64 558.1 64.1 592 68.2 601 79.7Q603 83 603 86.7V97Q603 103.5 598 103.5C590.3 102.7 576.8 92.4 549 92.8 542 92.4 509 93.7 510.5 117.8 510 136.8 537 143.8 540.2 144.6 576.6 155.6 588.8 157.4 603.3 174.2 620.4 196.5 611.2 222.5 607.7 229.7 588.6 267.2 539.2 264 538.4 264M578.6 368.9C508.6 420.7 406.9 448.2 320 448.2A469 469 0 0 1 2.8 327.5C-3.7 321.5 2.1 313.5 10 318A637 637 0 0 0 326.9 402 630 630 0 0 0 568.5 352.6C580.3 347.6 590.2 360.4 578.5 368.9M607.8 335.7C598.8 324 548.5 330.3 526 333 519.2 333.7 518 327.8 524.2 323.5 564.2 295.3 630 303.4 637.6 312.9 645.2 322.3 635.6 388.3 598.1 419.8 592.3 424.6 586.8 422 589.4 415.7 597.8 394.4 616.7 347.2 607.8 335.7" transform="translate(9 6)scale(.02344)"/>
+      <path fill="currentColor" d="M180.4 203C179.7 225.7 191 235.7 191.3 242A8 8 0 0 1 187.2 248.4L174.4 257.3A11 11 0 0 1 168.8 259.3C168.3 259.1 160.6 261 148.3 233.5A79 79 0 0 1 85.7 263.1C69.4 263.9 25.3 253.8 27.5 206.8 26 168.6 61.6 144.8 98.5 146.8 105.5 146.8 120 147.2 145.5 153V137.4C148.2 111 130.8 90.4 100.7 93.5 98.3 93.5 81.3 93 54.8 103.6 47.5 107 46.5 106.5 44.1 106.5 36.7 106.5 39.7 85 41 82.3 46.3 75.9 77 63.9 107.1 64A77 77 0 0 1 162.8 81.4 70 70 0 0 1 180.4 133.7zM94 235.4C126.4 234.9 140 215.4 143.3 204.9 145.7 195 145.3 188.5 145.3 177.5 135.7 175.2 121.7 172.7 105.8 172.7 90.6 171.5 63 178.3 64 204.9A27.8 27.8 0 0 0 94 235.4M265 258.4C257 259.3 253.3 253.7 252.1 248.2L202.4 83.4Q201 79.2 200.5 74.8A4.6 4.6 0 0 1 204.4 69.6H226.6C235.4 68.7 238.3 75.6 239.2 80L274.9 220.8 308 80C308.5 76.7 311 68.9 320.7 69.7H338C340.2 69.6 349.1 69.2 350.7 80.1L384 222.7 421 80.1C421.5 77.9 423.7 68.7 433.7 69.7H453.4C454.2 69.6 459.5 69 458.6 78.3 458.2 80.2 462 67.6 406 248.3 404.7 253.6 401 259.2 393.2 258.5H374.5C363.5 259.7 362 248.9 361.8 247.8L328.7 110.7 295.9 247.7C295.7 248.7 294.2 259.6 283.2 258.4zM538.3 264.2C532.5 264 504.4 263.8 481 251.8A13 13 0 0 1 473.2 239.8V229.2C473.2 220.7 479.4 222.2 482 223.2 492 227.3 498.6 230.4 511 232.8 547.5 240.4 563.6 230.5 567.6 228.4A23 23 0 0 0 572.8 193.4C562.3 184.6 557.3 184.3 519.7 172.4 515.1 171.1 476 158.8 475.9 120.1 475.3 91.8 501 63.9 545.4 64 558.1 64.1 592 68.2 601 79.7Q603 83 603 86.7V97Q603 103.5 598 103.5C590.3 102.7 576.8 92.4 549 92.8 542 92.4 509 93.7 510.5 117.8 510 136.8 537 143.8 540.2 144.6 576.6 155.6 588.8 157.4 603.3 174.2 620.4 196.5 611.2 222.5 607.7 229.7 588.6 267.2 539.2 264 538.4 264M578.6 368.9C508.6 420.7 406.9 448.2 320 448.2A469 469 0 0 1 2.8 327.5C-3.7 321.5 2.1 313.5 10 318A637 637 0 0 0 326.9 402 630 630 0 0 0 568.5 352.6C580.3 347.6 590.2 360.4 578.5 368.9M607.8 335.7C598.8 324 548.5 330.3 526 333 519.2 333.7 518 327.8 524.2 323.5 564.2 295.3 630 303.4 637.6 312.9 645.2 322.3 635.6 388.3 598.1 419.8 592.3 424.6 586.8 422 589.4 415.7 597.8 394.4 616.7 347.2 607.8 335.7" transform="translate(9 7.2)scale(.01875)"/>
     </symbol>
     <symbol id="vercel" viewBox="9 6 12 12">
       <path fill="currentColor" d="M12 1.6 24 22.4H0Z" transform="matrix(.5 0 0 .5 9 6)"/>
@@ -76,34 +103,31 @@
         <h3>Cloud &amp; DevOps</h3>
         <div class="badges">
           <span class="badge" style="--edge:#ff9900; --edge-dark:#ff9900; --icon:#c77700; --icon-dark:#ff9900">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-faaws" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-faaws" width="14" height="14"/></svg>
             <span>AWS</span>
           </span>
           <span class="badge" style="--edge:#326ce5; --edge-dark:#326ce5; --icon:#326ce5; --icon-dark:#326ce5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#kubernetes" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#kubernetes" width="14" height="14"/></svg>
             <span>Kubernetes</span>
           </span>
-          <span aria-hidden="true" class="row-break break-paired break-phone"></span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#vercel" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#vercel" width="14" height="14"/></svg>
             <span>Vercel</span>
           </span>
-          <span aria-hidden="true" class="row-break break-wide break-stacked"></span>
           <span class="badge" style="--edge:#0078d4; --edge-dark:#0078d4; --icon:#0078d4; --icon-dark:#0078d4">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-vscazure" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-vscazure" width="14" height="14"/></svg>
             <span>Azure</span>
           </span>
-          <span aria-hidden="true" class="row-break break-paired break-phone"></span>
           <span class="badge" style="--edge:#2496ed; --edge-dark:#2496ed; --icon:#228ddf; --icon-dark:#2496ed">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#docker" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#docker" width="14" height="14"/></svg>
             <span>Docker</span>
           </span>
           <span class="badge" style="--edge:#ef7b4d; --edge-dark:#ef7b4d; --icon:#d26c44; --icon-dark:#ef7b4d">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#argo" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#argo" width="14" height="14"/></svg>
             <span>Argo CD</span>
           </span>
           <span class="badge" style="--edge:#d24939; --edge-dark:#d24939; --icon:#d24939; --icon-dark:#d24939">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#jenkins" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#jenkins" width="14" height="14"/></svg>
             <span>Jenkins</span>
           </span>
         </div>

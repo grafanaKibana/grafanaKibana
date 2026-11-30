@@ -2,31 +2,20 @@
   <desc id="dark">Dark palette</desc>
   <desc id="first">First of two actions</desc>
   <desc id="first-dark">First of two actions, dark palette</desc>
-  <defs>
-    <radialGradient id="surface-light" cx=".5" cy="0" r=".84">
-      <stop stop-color="#7c3aed" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#7c3aed" stop-opacity=".025"/>
-    </radialGradient>
-    <radialGradient id="surface-dark" href="#surface-light">
-      <stop stop-color="#a079ff" stop-opacity=".15"/>
-      <stop offset="1" stop-color="#a079ff" stop-opacity=".035"/>
-    </radialGradient>
-  </defs>
   <style>
     .frame { fill: #f6f8fa; stroke: #d1d9e0; }
     [id$="dark"]:target ~ .frame { fill: #151b23; stroke: #343d48; }
-    .surface { x: 15px; width: calc(100% - 30px); }
     .label-offset { transform: translateX(0px); }
     [id^="first"]:target ~ .frame { width: calc(100% + 10px); }
-    [id^="first"]:target ~ svg .surface { width: calc(100% - 18px); }
+    [id^="first"]:target ~ foreignObject .btn { margin-right: 3px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
     [id^="first"]:target ~ svg .label-offset { transform: translateX(6px); }
-    .surface { color: #7c3aed; fill: url(#surface-light); stroke: currentColor; stroke-opacity: .4; }
+    .btn { box-sizing: border-box; height: 32px; margin: 0 15px; border: 1px solid #d1d9e0; border-radius: 6px; background: #f6f8fa; }
+    [id$="dark"]:target ~ foreignObject .btn { background: #212830; border-color: #3d444d; }
     .icon { color: #7548be; }
-    text { fill: #24292f; font: 500 14px/21px "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"; }
+    text { fill: #25292e; font: 500 14px/21px "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"; }
     .content { transform-box: fill-box; transform: translateX(-50%); }
-    [id$="dark"]:target ~ svg .surface { fill: url(#surface-dark); color: #a079ff; }
     [id$="dark"]:target ~ svg .icon { color: #b99aef; }
-    [id$="dark"]:target ~ svg text { fill: #e6edf3; }
+    [id$="dark"]:target ~ svg text { fill: #f0f6fc; }
     @media (max-width: 72px) {
       .content { transform: none; }
       .icon { transform: translate(-7px, 2px); }
@@ -34,9 +23,7 @@
     }
   </style>
   <rect class="frame" x=".5" y="-10" width="calc(100% - 1px)" height="55.5" rx="5.5"/>
-  <svg width="100%" height="46">
-    <rect class="surface" y="1" height="30" rx="6"/>
-  </svg>
+  <foreignObject width="100%" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="btn"></div></foreignObject>
   <svg x="50%" overflow="visible">
     <g class="label-offset"><g class="content">
       <g class="icon" transform="translate(0 9)" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">

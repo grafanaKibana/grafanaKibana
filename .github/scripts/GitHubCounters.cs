@@ -53,7 +53,7 @@ internal static class GitHubCounters
 
     private static string ReplaceCount(string svg, string name, long count)
     {
-        var marker = new Regex($"""(?<=data-count="{name}">)[^<]*(?=</tspan>)""");
+        var marker = new Regex($"""(?<=data-count="{name}">)[^<]*(?=</span>)""");
         if (marker.Count(svg) != 1)
         {
             throw new InvalidDataException($"Expected one {name} counter.");
