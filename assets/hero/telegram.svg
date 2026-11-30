@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="36" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
   <title id="title">Telegram</title>
   <style>
-    .surface { fill: #f6f8fa; stroke: #d1d9e0; stroke-opacity: 1; }
+    .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #087da9 40%, #d1d9e0); stroke-opacity: 1; }
     .caption { fill: #25292e; }
     .mark { color: #087da9; }
-    .square { display: none; }
     .mark { transform: translate(-40px, 8px); }
     .caption { text-anchor: middle; transform: translate(11px, 0); }
     @media (max-width: 145px) {
@@ -12,16 +11,17 @@
       .caption { text-anchor: middle; transform: none; }
     }
     @media (prefers-color-scheme: dark) {
-      .surface { fill: #212830; stroke: #3d444d; stroke-opacity: 1; }
+      .surface { fill: #212830; stroke: color-mix(in srgb, #35b7eb 40%, #3d444d); stroke-opacity: 1; }
       .caption { fill: #f0f6fc; }
       .mark { color: #35b7eb; }
     }
-    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: #d1d9e0; stroke-opacity: 1; }
+    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #087da9 40%, #d1d9e0); stroke-opacity: 1; }
     [id^="light"]:target ~ .art .caption { fill: #25292e; }
     [id^="light"]:target ~ .art .mark { color: #087da9; }
-    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: #3d444d; stroke-opacity: 1; }
+    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: color-mix(in srgb, #35b7eb 40%, #3d444d); stroke-opacity: 1; }
     [id^="dark"]:target ~ .art .caption { fill: #f0f6fc; }
     [id^="dark"]:target ~ .art .mark { color: #35b7eb; }
+    .square { display: none; }
     /* A fragment such as #dark-tl-tr keeps only the listed corners round. */
     [id*="-"]:target ~ .art .round { display: none; }
     [id*="-"]:target ~ .art .square { display: inline; }
@@ -39,7 +39,8 @@
   <desc id="auto-none">System appearance, square corners</desc>
   <desc id="light-none">Light appearance, square corners</desc>
   <desc id="dark-none">Dark appearance, square corners</desc>
-  <svg class="art" y="2" width="100%" height="32" overflow="hidden">
+  <!-- Centred vertically, so a button sits level with a taller neighbour in its row. -->
+  <svg class="art" y="calc(50% - 16px)" width="100%" height="32" overflow="hidden">
     <svg class="tl" width="50%" height="50%"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
     <svg class="tr" x="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
     <svg class="bl" y="50%" width="50%" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>

@@ -79,8 +79,8 @@
   </style>
   <defs>
     <symbol id="microsoft" viewBox="0 0 23 23">
-      <path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/>
-      <path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/>
+      <path fill="currentColor" d="M1 1h10v10H1z"/><path fill="currentColor" d="M12 1h10v10H12z"/>
+      <path fill="currentColor" d="M1 12h10v10H1z"/><path fill="currentColor" d="M12 12h10v10H12z"/>
     </symbol>
     <symbol id="ri-tbbrandopenai" viewBox="9 6 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M11.2 19.4A3.5 3.5 0 0 0 18 18.2V13L12 9.7" transform="matrix(.5 0 0 .5 9 6)"/>
