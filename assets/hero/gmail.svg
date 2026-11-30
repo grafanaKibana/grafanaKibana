@@ -1,36 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="48" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="36" role="img" aria-labelledby="title">
   <title id="title">Gmail</title>
   <style>
-    @media (prefers-color-scheme: dark) {
-      .top { stop-color: #2d1f23; }
-      .base { stop-color: #15141a; }
-      .frame { stroke: #48515b; }
-      .mark { color: #ef736b; }
-      .caption { fill: #e6edf3; }
+    .surface { fill: #f6f8fa; stroke: #d1d9e0; stroke-opacity: 1; }
+    .caption { fill: #25292e; }
+    .mark { color: #c63d31; }
+    .square { display: none; }
+    .mark { transform: translate(-28px, 8px); }
+    .caption { text-anchor: middle; transform: translate(11px, 0); }
+    @media (max-width: 145px) {
+      .mark { display: none; }
+      .caption { text-anchor: middle; transform: none; }
     }
-    #light:target ~ defs .top { stop-color: #f9eae8; }
-    #light:target ~ defs .base { stop-color: #fefafa; }
-    #light:target ~ .art .frame { stroke: #b4bdc6; }
-    #light:target ~ .art .mark { color: #c63d31; }
-    #light:target ~ .art .caption { fill: #24292f; }
-    #dark:target ~ defs .top { stop-color: #2d1f23; }
-    #dark:target ~ defs .base { stop-color: #15141a; }
-    #dark:target ~ .art .frame { stroke: #48515b; }
-    #dark:target ~ .art .mark { color: #ef736b; }
-    #dark:target ~ .art .caption { fill: #e6edf3; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #212830; stroke: #3d444d; stroke-opacity: 1; }
+      .caption { fill: #f0f6fc; }
+      .mark { color: #ef736b; }
+    }
+    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: #d1d9e0; stroke-opacity: 1; }
+    [id^="light"]:target ~ .art .caption { fill: #25292e; }
+    [id^="light"]:target ~ .art .mark { color: #c63d31; }
+    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: #3d444d; stroke-opacity: 1; }
+    [id^="dark"]:target ~ .art .caption { fill: #f0f6fc; }
+    [id^="dark"]:target ~ .art .mark { color: #ef736b; }
+    /* A fragment such as #dark-tl-tr keeps only the listed corners round. */
+    [id*="-"]:target ~ .art .round { display: none; }
+    [id*="-"]:target ~ .art .square { display: inline; }
+    [id*="-tl"]:target ~ .art .tl .round { display: inline; }
+    [id*="-tl"]:target ~ .art .tl .square { display: none; }
+    [id*="-tr"]:target ~ .art .tr .round { display: inline; }
+    [id*="-tr"]:target ~ .art .tr .square { display: none; }
+    [id*="-bl"]:target ~ .art .bl .round { display: inline; }
+    [id*="-bl"]:target ~ .art .bl .square { display: none; }
+    [id*="-br"]:target ~ .art .br .round { display: inline; }
+    [id*="-br"]:target ~ .art .br .square { display: none; }
   </style>
   <desc id="light">Light appearance</desc>
   <desc id="dark">Dark appearance</desc>
-  <defs>
-    <radialGradient id="wash" cx="50%" cy="-35%" r="125%">
-      <stop class="top" stop-color="#f9eae8"/>
-      <stop class="base" offset="1" stop-color="#fefafa"/>
-    </radialGradient>
-  </defs>
-  <svg class="art" y="2" width="100%" height="44" overflow="hidden">
-    <rect class="frame" x="2.5" y=".5" width="calc(100% - 5px)" height="43" rx="6" fill="url(#wash)" stroke="#b4bdc6" stroke-width="1"/>
-    <g class="mark" color="#c63d31" transform="translate(-28 14)"><svg x="50%" viewBox="13 8 16 16" width="16" height="16" fill="currentColor"><path fill="currentColor" d="M24 5.5V19.4Q23.9 20.9 22.4 21H18.5V11.7L12 16.7 5.5 11.6V21H1.6A1.6 1.6 0 0 1 0 19.4V5.4C0 3.5 2.3 2.4 4 3.5L5.4 4.7 12 9.6 18.5 4.5 20.1 3.5C21.7 2.3 24 3.5 24 5.5" transform="translate(13 8)scale(.66667)" /></svg></g>
-    <text class="caption" x="50%" y="27" transform="translate(11 0)" text-anchor="middle" fill="#24292f"
+  <desc id="auto-none">System appearance, square corners</desc>
+  <desc id="light-none">Light appearance, square corners</desc>
+  <desc id="dark-none">Dark appearance, square corners</desc>
+  <svg class="art" y="2" width="100%" height="32" overflow="hidden">
+    <svg class="tl" width="50%" height="50%"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
+    <svg class="tr" x="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
+    <svg class="bl" y="50%" width="50%" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
+    <svg class="br" x="50%" y="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
+    <g class="mark" color="#c63d31"><svg x="50%" viewBox="13 8 16 16" width="16" height="16" fill="currentColor"><path fill="currentColor" d="M24 5.5V19.4Q23.9 20.9 22.4 21H18.5V11.7L12 16.7 5.5 11.6V21H1.6A1.6 1.6 0 0 1 0 19.4V5.4C0 3.5 2.3 2.4 4 3.5L5.4 4.7 12 9.6 18.5 4.5 20.1 3.5C21.7 2.3 24 3.5 24 5.5" transform="translate(13 8)scale(.66667)" /></svg></g>
+    <text class="caption" x="50%" y="21" fill="#25292e"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14" font-weight="500">Gmail</text>
   </svg>
 </svg>

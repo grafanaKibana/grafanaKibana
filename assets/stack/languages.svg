@@ -23,7 +23,8 @@
       height: 32px; display: flex; flex: 1 1 0; min-width: max-content;
       align-items: center; justify-content: center; gap: 4px; padding-inline: 4px;
       font-size: 14px; line-height: 21px; font-weight: 500; white-space: nowrap;
-      background: #fff; border: 1px solid color-mix(in srgb, var(--edge) 18%, #e9edf1); border-radius: 6px;
+      color: color-mix(in srgb, var(--edge) 62%, #000000); background: color-mix(in srgb, var(--edge) 12%, #ffffff);
+      border: 1px solid transparent; border-radius: 2em;
     }
     .row-break { display: none; }
     :is(#wide-light, #wide-dark):target ~ foreignObject .break-wide,
@@ -40,7 +41,7 @@
     }
     .badge svg { flex: none; color: var(--icon); }
     :is(#wide-dark, #stacked-dark, #phone-dark):target ~ foreignObject .panel { color: #e6edf3; background: #151b23; border-color: #30363d; }
-    :is(#wide-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge { background: #0d1117; border-color: color-mix(in srgb, var(--edge-dark) 18%, #212830); }
+    :is(#wide-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge { color: color-mix(in srgb, var(--edge-dark) 60%, #ffffff); background: color-mix(in srgb, var(--edge-dark) 20%, #0d1117); }
     :is(#wide-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge svg { color: var(--icon-dark); }
   </style>
   <defs>
