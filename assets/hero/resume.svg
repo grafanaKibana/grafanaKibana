@@ -1,51 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
   <title id="title">Download résumé</title>
   <style>
-    .surface { fill: #1f883d; stroke: #1f2328; stroke-opacity: .15; }
-    .caption { fill: #ffffff; }
-    .mark { color: #ffffff; }
-    .mark { transform: translate(-72px, 12px); }
-    .caption { text-anchor: middle; transform: translate(10px, 0); }
+    .slot { box-sizing: border-box; height: 100%; display: flex; align-items: flex-end; padding: 0 2.5px 2px; }
+    .button {
+      box-sizing: border-box; position: relative; overflow: hidden; width: 100%; height: 40px;
+      display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 8px;
+      border: 1px solid; border-radius: 6px; white-space: nowrap;
+      font: 500 14px/20px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    }
+    .icon { flex: none; width: 16px; height: 16px; }
+    .count { font-weight: 600; }
+    .button { background: #1f883d; border-color: rgba(31, 35, 40, .15); color: #ffffff; }
+    .icon { color: #ffffff; }
     @media (max-width: 145px) {
-      .mark { display: none; }
-      .caption { text-anchor: middle; transform: none; font-size: 12.5px; }
+      .icon { display: none; }
+      .button { font-size: 12.5px; }
     }
     @media (prefers-color-scheme: dark) {
-      .surface { fill: #238636; stroke: #f0f6fc; stroke-opacity: .1; }
-      .caption { fill: #ffffff; }
-      .mark { color: #ffffff; }
+      .button { background: #238636; border-color: rgba(240, 246, 252, .1); color: #ffffff; }
+      .icon { color: #ffffff; }
     }
-    [id^="light"]:target ~ .art .surface { fill: #1f883d; stroke: #1f2328; stroke-opacity: .15; }
-    [id^="light"]:target ~ .art .caption { fill: #ffffff; }
-    [id^="light"]:target ~ .art .mark { color: #ffffff; }
-    [id^="dark"]:target ~ .art .surface { fill: #238636; stroke: #f0f6fc; stroke-opacity: .1; }
-    [id^="dark"]:target ~ .art .caption { fill: #ffffff; }
-    [id^="dark"]:target ~ .art .mark { color: #ffffff; }
-    .reflection { opacity: 0; }
+    [id^="light"]:target ~ foreignObject .button { background: #1f883d; border-color: rgba(31, 35, 40, .15); color: #ffffff; }
+    [id^="light"]:target ~ foreignObject .icon { color: #ffffff; }
+    [id^="dark"]:target ~ foreignObject .button { background: #238636; border-color: rgba(240, 246, 252, .1); color: #ffffff; }
+    [id^="dark"]:target ~ foreignObject .icon { color: #ffffff; }
+    .sheen { position: absolute; inset: -18px -40px; opacity: 0;
+      background: radial-gradient(closest-side, rgba(255, 249, 219, .33), rgba(255, 244, 202, .12) 44%, rgba(255, 244, 202, 0)); }
     @media (prefers-reduced-motion: no-preference) {
-      .reflection { opacity: .5; animation: sheen 12s ease-in-out infinite; }
+      .sheen { opacity: .5; animation: sheen 12s ease-in-out infinite; }
       @keyframes sheen {
-        0% { transform: translate(-115%, -14px) skewX(-24deg); }
-        10%, 100% { transform: translate(115%, 14px) skewX(-24deg); }
+        0% { transform: translateX(-115%) skewX(-24deg); }
+        10%, 100% { transform: translateX(115%) skewX(-24deg); }
       }
     }
   </style>
   <desc id="light">Light appearance</desc>
   <desc id="dark">Dark appearance</desc>
-  <defs>
-    <clipPath id="frame"><rect x="2.5" y=".5" width="calc(100% - 5px)" height="39" rx="6"/></clipPath>
-    <radialGradient id="sheen">
-      <stop stop-color="#fff9db" stop-opacity=".33"/>
-      <stop offset=".44" stop-color="#fff4ca" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#fff4ca" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <!-- Bottom-aligned with a 2px margin, so a button sits level with a taller neighbour in its row. -->
-  <svg class="art" y="calc(100% - 42px)" width="100%" height="40" overflow="hidden">
-    <rect class="surface" x="2.5" y=".5" width="calc(100% - 5px)" height="39" rx="5.5"/>
-    <g clip-path="url(#frame)"><g class="reflection" opacity="0"><ellipse cx="50%" cy="20" rx="45" ry="68" fill="url(#sheen)"/></g></g>
-    <g class="mark" color="#ffffff"><svg x="50%" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></g>
-    <text class="caption" x="50%" y="25" fill="#ffffff"
-        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14" font-weight="500">Download résumé</text>
-  </svg>
+  <!-- The button sits at the bottom of its slot, so it lines up with a taller neighbour in its row. -->
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="slot">
+      <div class="button"><span class="sheen"></span><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download résumé</span></div>
+    </div>
+  </foreignObject>
 </svg>

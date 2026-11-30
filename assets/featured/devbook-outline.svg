@@ -4,9 +4,8 @@
     .frame { fill: #f6f8fa; stroke: #d1d9e0; }
     [id$="dark"]:target ~ .frame { fill: #151b23; stroke: #343d48; }
     .label-offset { transform: translateX(0px); }
-    .surface { fill: #f6f8fa; stroke: #d1d9e0; }
-    [id$="dark"]:target ~ svg .surface { fill: #212830; stroke: #3d444d; }
-    .square { display: none; }
+    .btn { box-sizing: border-box; height: 32px; margin: 0 15px; border: 1px solid #d1d9e0; border-radius: 6px; background: #f6f8fa; }
+    [id$="dark"]:target ~ foreignObject .btn { background: #212830; border-color: #3d444d; }
     .icon { color: #437100; }
     text { fill: #25292e; font: 500 14px/21px "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"; }
     .content { transform-box: fill-box; transform: translateX(-50%); }
@@ -19,9 +18,7 @@
     }
   </style>
   <rect class="frame" x=".5" y="-10" width="calc(100% - 1px)" height="55.5" rx="5.5"/>
-  <!-- Each half draws the button past the middle, so only its own outer corners show; the start half overlaps by 1px to avoid a seam. -->
-  <svg width="calc(50% + 1px)" height="46"><rect class="surface" x="15" y=".5" width="200%" height="31" rx="6"/></svg>
-  <svg x="50%" width="50%" height="46"><rect class="surface end-round" x="calc(-100% - 15px)" y=".5" width="200%" height="31" rx="6"/></svg>
+  <foreignObject width="100%" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="btn"></div></foreignObject>
   <svg x="50%" overflow="visible">
     <g class="label-offset"><g class="content">
       <g class="icon" transform="translate(0 9)" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">

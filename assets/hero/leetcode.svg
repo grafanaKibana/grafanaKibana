@@ -1,52 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
   <title id="title">LeetCode</title>
   <style>
-    .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #a75e00 20%, #d1d9e0); stroke-opacity: 1; }
-    .caption { fill: #25292e; }
-    .mark { color: #a75e00; }
-    .mark { transform: translate(-42px, 8px); }
-    .caption { text-anchor: middle; transform: translate(11px, 0); }
+    .slot { box-sizing: border-box; height: 100%; display: flex; align-items: flex-end; padding: 0 2.5px 2px; }
+    .button {
+      box-sizing: border-box; position: relative; overflow: hidden; width: 100%; height: 32px;
+      display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 8px;
+      border: 1px solid; border-radius: 6px; white-space: nowrap;
+      font: 500 14px/20px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    }
+    .icon { flex: none; width: 16px; height: 16px; }
+    .count { font-weight: 600; }
+    .button { background: #f6f8fa; border-color: color-mix(in srgb, #a75e00 20%, #d1d9e0); color: #25292e; }
+    .icon { color: #a75e00; }
     @media (max-width: 145px) {
-      .mark { display: none; }
-      .caption { text-anchor: middle; transform: none; }
+      .icon { display: none; }
     }
     @media (prefers-color-scheme: dark) {
-      .surface { fill: #212830; stroke: color-mix(in srgb, #ffa116 20%, #3d444d); stroke-opacity: 1; }
-      .caption { fill: #f0f6fc; }
-      .mark { color: #ffa116; }
+      .button { background: #212830; border-color: color-mix(in srgb, #ffa116 20%, #3d444d); color: #f0f6fc; }
+      .icon { color: #ffa116; }
     }
-    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #a75e00 20%, #d1d9e0); stroke-opacity: 1; }
-    [id^="light"]:target ~ .art .caption { fill: #25292e; }
-    [id^="light"]:target ~ .art .mark { color: #a75e00; }
-    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: color-mix(in srgb, #ffa116 20%, #3d444d); stroke-opacity: 1; }
-    [id^="dark"]:target ~ .art .caption { fill: #f0f6fc; }
-    [id^="dark"]:target ~ .art .mark { color: #ffa116; }
-    .square { display: none; }
+    [id^="light"]:target ~ foreignObject .button { background: #f6f8fa; border-color: color-mix(in srgb, #a75e00 20%, #d1d9e0); color: #25292e; }
+    [id^="light"]:target ~ foreignObject .icon { color: #a75e00; }
+    [id^="dark"]:target ~ foreignObject .button { background: #212830; border-color: color-mix(in srgb, #ffa116 20%, #3d444d); color: #f0f6fc; }
+    [id^="dark"]:target ~ foreignObject .icon { color: #ffa116; }
     /* A fragment such as #dark-tl-tr keeps only the listed corners round. */
-    [id*="-"]:target ~ .art .round { display: none; }
-    [id*="-"]:target ~ .art .square { display: inline; }
-    [id*="-tl"]:target ~ .art .tl .round { display: inline; }
-    [id*="-tl"]:target ~ .art .tl .square { display: none; }
-    [id*="-tr"]:target ~ .art .tr .round { display: inline; }
-    [id*="-tr"]:target ~ .art .tr .square { display: none; }
-    [id*="-bl"]:target ~ .art .bl .round { display: inline; }
-    [id*="-bl"]:target ~ .art .bl .square { display: none; }
-    [id*="-br"]:target ~ .art .br .round { display: inline; }
-    [id*="-br"]:target ~ .art .br .square { display: none; }
+    [id*="-"]:target ~ foreignObject .button { border-radius: 0; }
+    [id*="-tl"]:target ~ foreignObject .button { border-top-left-radius: 6px; }
+    [id*="-tr"]:target ~ foreignObject .button { border-top-right-radius: 6px; }
+    [id*="-bl"]:target ~ foreignObject .button { border-bottom-left-radius: 6px; }
+    [id*="-br"]:target ~ foreignObject .button { border-bottom-right-radius: 6px; }
   </style>
   <desc id="light">Light appearance</desc>
   <desc id="dark">Dark appearance</desc>
   <desc id="auto-none">System appearance, square corners</desc>
   <desc id="light-none">Light appearance, square corners</desc>
   <desc id="dark-none">Dark appearance, square corners</desc>
-  <!-- Bottom-aligned with a 2px margin, so a button sits level with a taller neighbour in its row. -->
-  <svg class="art" y="calc(100% - 34px)" width="100%" height="32" overflow="hidden">
-    <svg class="tl" width="calc(50% + 1px)" height="calc(50% + 1px)"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
-    <svg class="tr" x="50%" width="50%" height="calc(50% + 1px)"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
-    <svg class="bl" y="50%" width="calc(50% + 1px)" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
-    <svg class="br" x="50%" y="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
-    <g class="mark" color="#a75e00"><svg x="50%" viewBox="13 8 16 16" width="16" height="16" fill="currentColor"><path fill="currentColor" d="M13.5 0A1 1 0 0 0 12.5.4L7.1 6.2 3.3 10.4A5 5 0 0 0 2 12.4L1.9 13A6 6 0 0 0 2 15.3L2.4 16.3A6 6 0 0 0 3.6 18.2L8 22.4A6 6 0 0 0 16 22.4L18.5 19.8Q19 19 18.4 18A1.4 1.4 0 0 0 16.4 18L14 20.5A3 3 0 0 1 9.8 20.4L5.5 16.2A3 3 0 0 1 4.5 13.9L4.8 13.4 5.3 12.2 9 8.2C10.1 7 12.3 6.7 13.6 7.7L17 10.7Q18 11.4 19 10.5A1.4 1.4 0 0 0 18.8 8.5L15.3 5.7Q14 4.7 12.5 4.5L14.5 2.3A1.4 1.4 0 0 0 13.5 0M10.6 12.8A1.4 1.4 0 0 0 9.2 14.2 1.4 1.4 0 0 0 10.6 15.6H20.8A1.4 1.4 0 0 0 22.2 14.2 1.4 1.4 0 0 0 20.8 12.8z" transform="translate(13 8)scale(.66667)" /></svg></g>
-    <text class="caption" x="50%" y="21" fill="#25292e"
-        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14" font-weight="500">LeetCode</text>
-  </svg>
+  <!-- The button sits at the bottom of its slot, so it lines up with a taller neighbour in its row. -->
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="slot">
+      <div class="button"><svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="13 8 16 16" width="16" height="16" fill="currentColor"><path fill="currentColor" d="M13.5 0A1 1 0 0 0 12.5.4L7.1 6.2 3.3 10.4A5 5 0 0 0 2 12.4L1.9 13A6 6 0 0 0 2 15.3L2.4 16.3A6 6 0 0 0 3.6 18.2L8 22.4A6 6 0 0 0 16 22.4L18.5 19.8Q19 19 18.4 18A1.4 1.4 0 0 0 16.4 18L14 20.5A3 3 0 0 1 9.8 20.4L5.5 16.2A3 3 0 0 1 4.5 13.9L4.8 13.4 5.3 12.2 9 8.2C10.1 7 12.3 6.7 13.6 7.7L17 10.7Q18 11.4 19 10.5A1.4 1.4 0 0 0 18.8 8.5L15.3 5.7Q14 4.7 12.5 4.5L14.5 2.3A1.4 1.4 0 0 0 13.5 0M10.6 12.8A1.4 1.4 0 0 0 9.2 14.2 1.4 1.4 0 0 0 10.6 15.6H20.8A1.4 1.4 0 0 0 22.2 14.2 1.4 1.4 0 0 0 20.8 12.8z" transform="translate(13 8)scale(.66667)" /></svg><span>LeetCode</span></div>
+    </div>
+  </foreignObject>
 </svg>
