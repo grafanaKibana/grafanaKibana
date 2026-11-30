@@ -10,7 +10,7 @@ switch (args)
         await GitHubCounters.RefreshAsync(http);
         break;
     case ["covers"]:
-        await PortfolioCovers.RefreshAsync(http);
+        await FeaturedCovers.RefreshAsync(http);
         break;
     case ["tokscale"]:
         await Tokscale.RefreshAsync(http);

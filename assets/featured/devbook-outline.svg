@@ -28,14 +28,9 @@
       text { text-anchor: middle; transform: translate(-19px, 7px); }
     }
   </style>
-  <g class="frame">
-    <rect width="100%" height="46" stroke="none"/>
-    <line x2="100%" y1="45.5" y2="45.5"/>
-    <path d="M.5 0v46"/>
-    <line class="right" x1="100%" x2="100%" y2="46" stroke-width="2"/>
-  </g>
+  <rect class="frame" x=".5" y="-10" width="calc(100% - 1px)" height="55.5" rx="5.5"/>
   <svg width="100%" height="46">
-    <rect class="surface" y="1" height="30"/>
+    <rect class="surface" y="1" height="30" rx="6"/>
   </svg>
   <svg x="50%" overflow="visible">
     <g class="label-offset"><g class="content">
