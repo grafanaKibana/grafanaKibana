@@ -36,17 +36,17 @@
   </style>
   <desc id="light">Light appearance</desc>
   <desc id="dark">Dark appearance</desc>
-  <desc id="auto-tl-tr">System appearance, round top-left and top-right only</desc>
-  <desc id="light-tl-tr">Light appearance, round top-left and top-right only</desc>
-  <desc id="dark-tl-tr">Dark appearance, round top-left and top-right only</desc>
   <desc id="auto-tr">System appearance, round top-right only</desc>
   <desc id="light-tr">Light appearance, round top-right only</desc>
   <desc id="dark-tr">Dark appearance, round top-right only</desc>
-  <!-- Centred vertically, so a button sits level with a taller neighbour in its row. -->
-  <svg class="art" y="calc(50% - 16px)" width="100%" height="32" overflow="hidden">
-    <svg class="tl" width="50%" height="50%"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
-    <svg class="tr" x="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
-    <svg class="bl" y="50%" width="50%" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
+  <desc id="auto-none">System appearance, square corners</desc>
+  <desc id="light-none">Light appearance, square corners</desc>
+  <desc id="dark-none">Dark appearance, square corners</desc>
+  <!-- Bottom-aligned with a 2px margin, so a button sits level with a taller neighbour in its row. -->
+  <svg class="art" y="calc(100% - 34px)" width="100%" height="32" overflow="hidden">
+    <svg class="tl" width="calc(50% + 1px)" height="calc(50% + 1px)"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
+    <svg class="tr" x="50%" width="50%" height="calc(50% + 1px)"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
+    <svg class="bl" y="50%" width="calc(50% + 1px)" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
     <svg class="br" x="50%" y="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
     <g class="mark" color="#9a6700"><svg x="50%" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.6l6.2-.9z"/></svg></g>
     <text class="caption" x="50%" y="21" fill="#25292e"

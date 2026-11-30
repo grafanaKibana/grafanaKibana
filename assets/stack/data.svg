@@ -87,23 +87,23 @@
         <h3>Data</h3>
         <div class="badges">
           <span class="badge" style="--edge:#cc2927; --edge-dark:#cc2927; --icon:#cc2927; --icon-dark:#cd2b29">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-dimsqlserver" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-dimsqlserver" width="14" height="14"/></svg>
             <span>MS SQL Server</span>
           </span>
           <span class="badge" style="--edge:#4169e1; --edge-dark:#4169e1; --icon:#4169e1; --icon-dark:#4169e1">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#postgresql" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#postgresql" width="14" height="14"/></svg>
             <span>PostgreSQL</span>
           </span>
           <span class="badge" style="--edge:#008d88; --edge-dark:#00bfb3; --icon:#008d88; --icon-dark:#00bfb3">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#elasticsearch" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#elasticsearch" width="14" height="14"/></svg>
             <span>Elasticsearch</span>
           </span>
           <span class="badge" style="--edge:#47a248; --edge-dark:#47a248; --icon:#439a44; --icon-dark:#47a248">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#mongodb" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#mongodb" width="14" height="14"/></svg>
             <span>MongoDB</span>
           </span>
           <span class="badge" style="--edge:#231f20; --edge-dark:#8b949e; --icon:#231f20; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#apachekafka" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#apachekafka" width="14" height="14"/></svg>
             <span>Kafka</span>
           </span>
         </div>

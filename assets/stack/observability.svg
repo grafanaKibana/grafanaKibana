@@ -86,27 +86,27 @@
         <h3>Observability &amp; CI/CD</h3>
         <div class="badges">
           <span class="badge" style="--edge:#f46800; --edge-dark:#f46800; --icon:#e36100; --icon-dark:#f46800">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#grafana" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#grafana" width="14" height="14"/></svg>
             <span>Grafana</span>
           </span>
           <span class="badge" style="--edge:#e6522c; --edge-dark:#e6522c; --icon:#e6522c; --icon-dark:#e6522c">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#prometheus" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#prometheus" width="14" height="14"/></svg>
             <span>Prometheus</span>
           </span>
           <span class="badge" style="--edge:#c72f76; --edge-dark:#f04e98; --icon:#c72f76; --icon-dark:#f04e98">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#kibana" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#kibana" width="14" height="14"/></svg>
             <span>Kibana</span>
           </span>
           <span class="badge" style="--edge:#0078d7; --edge-dark:#0078d7; --icon:#0078d7; --icon-dark:#0078d7">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-vscazuredevops" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-vscazuredevops" width="14" height="14"/></svg>
             <span>Azure DevOps</span>
           </span>
           <span class="badge" style="--edge:#2088ff; --edge-dark:#2088ff; --icon:#2087fc; --icon-dark:#2088ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#githubactions" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#githubactions" width="14" height="14"/></svg>
             <span>GitHub Actions</span>
           </span>
           <span class="badge" style="--edge:#fc6d26; --edge-dark:#fc6d26; --icon:#e06122; --icon-dark:#fc6d26">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#gitlab" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#gitlab" width="14" height="14"/></svg>
             <span>GitLab CI/CD</span>
           </span>
         </div>

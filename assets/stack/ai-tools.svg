@@ -102,35 +102,35 @@
         <h3>AI Development Tools</h3>
         <div class="badges">
           <span class="badge" style="--edge:#d97757; --edge-dark:#d97757; --icon:#cc7052; --icon-dark:#d97757">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#anthropic" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#anthropic" width="14" height="14"/></svg>
             <span>Claude Code</span>
           </span>
           <span class="badge" style="--edge:#d97757; --edge-dark:#d97757; --icon:#cc7052; --icon-dark:#d97757">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#anthropic" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#anthropic" width="14" height="14"/></svg>
             <span>Claude Design</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
             <span>Codex</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#cursor" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#cursor" width="14" height="14"/></svg>
             <span>Cursor</span>
           </span>
           <span class="badge" style="--edge:#ff570a; --edge-dark:#ff570a; --icon:#f05209; --icon-dark:#ff570a">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#coderabbit" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#coderabbit" width="14" height="14"/></svg>
             <span>CodeRabbit</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#opencode" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#opencode" width="14" height="14"/></svg>
             <span>OpenCode</span>
           </span>
           <span class="badge" style="--edge:#4d9abf; --edge-dark:#4d9abf; --icon:#4891b4; --icon-dark:#4d9abf">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#probot" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#probot" width="14" height="14"/></svg>
             <span>Pi</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#githubcopilot" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#githubcopilot" width="14" height="14"/></svg>
             <span>GitHub Copilot</span>
           </span>
         </div>

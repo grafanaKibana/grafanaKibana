@@ -19,8 +19,8 @@
     }
   </style>
   <rect class="frame" x="-10" y="-10" width="calc(100% + 9.5px)" height="55.5" rx="5.5"/>
-  <!-- Each half draws the button past the middle, so only its own outer corners show. -->
-  <svg width="50%" height="46"><rect class="surface" x="3" y=".5" width="200%" height="31"/></svg>
+  <!-- Each half draws the button past the middle, so only its own outer corners show; the start half overlaps by 1px to avoid a seam. -->
+  <svg width="calc(50% + 1px)" height="46"><rect class="surface" x="3" y=".5" width="200%" height="31"/></svg>
   <svg x="50%" width="50%" height="46"><rect class="surface end-round" x="calc(-100% - 15px)" y=".5" width="200%" height="31" rx="6"/></svg>
   <svg x="50%" overflow="visible">
     <g class="label-offset"><g class="content">

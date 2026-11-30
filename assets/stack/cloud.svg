@@ -103,31 +103,31 @@
         <h3>Cloud &amp; DevOps</h3>
         <div class="badges">
           <span class="badge" style="--edge:#ff9900; --edge-dark:#ff9900; --icon:#c77700; --icon-dark:#ff9900">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-faaws" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-faaws" width="14" height="14"/></svg>
             <span>AWS</span>
           </span>
           <span class="badge" style="--edge:#326ce5; --edge-dark:#326ce5; --icon:#326ce5; --icon-dark:#326ce5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#kubernetes" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#kubernetes" width="14" height="14"/></svg>
             <span>Kubernetes</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#vercel" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#vercel" width="14" height="14"/></svg>
             <span>Vercel</span>
           </span>
           <span class="badge" style="--edge:#0078d4; --edge-dark:#0078d4; --icon:#0078d4; --icon-dark:#0078d4">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-vscazure" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-vscazure" width="14" height="14"/></svg>
             <span>Azure</span>
           </span>
           <span class="badge" style="--edge:#2496ed; --edge-dark:#2496ed; --icon:#228ddf; --icon-dark:#2496ed">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#docker" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#docker" width="14" height="14"/></svg>
             <span>Docker</span>
           </span>
           <span class="badge" style="--edge:#ef7b4d; --edge-dark:#ef7b4d; --icon:#d26c44; --icon-dark:#ef7b4d">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#argo" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#argo" width="14" height="14"/></svg>
             <span>Argo CD</span>
           </span>
           <span class="badge" style="--edge:#d24939; --edge-dark:#d24939; --icon:#d24939; --icon-dark:#d24939">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#jenkins" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#jenkins" width="14" height="14"/></svg>
             <span>Jenkins</span>
           </span>
         </div>

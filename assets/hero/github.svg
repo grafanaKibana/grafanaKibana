@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
   <title id="title">Ask a public question on GitHub</title>
   <style>
-    .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #59636e 40%, #d1d9e0); stroke-opacity: 1; }
+    .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #59636e 20%, #d1d9e0); stroke-opacity: 1; }
     .caption { fill: #25292e; }
     .mark { color: #59636e; }
     .mark { transform: translate(-34px, 8px); }
@@ -11,14 +11,14 @@
       .caption { text-anchor: middle; transform: none; }
     }
     @media (prefers-color-scheme: dark) {
-      .surface { fill: #212830; stroke: color-mix(in srgb, #a5adb6 40%, #3d444d); stroke-opacity: 1; }
+      .surface { fill: #212830; stroke: color-mix(in srgb, #a5adb6 20%, #3d444d); stroke-opacity: 1; }
       .caption { fill: #f0f6fc; }
       .mark { color: #a5adb6; }
     }
-    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #59636e 40%, #d1d9e0); stroke-opacity: 1; }
+    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #59636e 20%, #d1d9e0); stroke-opacity: 1; }
     [id^="light"]:target ~ .art .caption { fill: #25292e; }
     [id^="light"]:target ~ .art .mark { color: #59636e; }
-    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: color-mix(in srgb, #a5adb6 40%, #3d444d); stroke-opacity: 1; }
+    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: color-mix(in srgb, #a5adb6 20%, #3d444d); stroke-opacity: 1; }
     [id^="dark"]:target ~ .art .caption { fill: #f0f6fc; }
     [id^="dark"]:target ~ .art .mark { color: #a5adb6; }
     .square { display: none; }
@@ -42,11 +42,11 @@
   <desc id="auto-bl-br">System appearance, round bottom-left and bottom-right only</desc>
   <desc id="light-bl-br">Light appearance, round bottom-left and bottom-right only</desc>
   <desc id="dark-bl-br">Dark appearance, round bottom-left and bottom-right only</desc>
-  <!-- Centred vertically, so a button sits level with a taller neighbour in its row. -->
-  <svg class="art" y="calc(50% - 16px)" width="100%" height="32" overflow="hidden">
-    <svg class="tl" width="50%" height="50%"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
-    <svg class="tr" x="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
-    <svg class="bl" y="50%" width="50%" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
+  <!-- Bottom-aligned with a 2px margin, so a button sits level with a taller neighbour in its row. -->
+  <svg class="art" y="calc(100% - 34px)" width="100%" height="32" overflow="hidden">
+    <svg class="tl" width="calc(50% + 1px)" height="calc(50% + 1px)"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
+    <svg class="tr" x="50%" width="50%" height="calc(50% + 1px)"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
+    <svg class="bl" y="50%" width="calc(50% + 1px)" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
     <svg class="br" x="50%" y="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
     <g class="mark" color="#59636e"><svg x="50%" viewBox="13 8 16 16" width="16" height="16" fill="currentColor"><path fill="currentColor" d="M12 .3A12 12 0 0 0 8.2 23.7Q9 23.7 9 23V21.1C5.7 21.8 5 19.5 5 19.5 4.4 18 3.6 17.7 3.6 17.7 2.6 17 3.7 17 3.7 17 5 17 5.6 18.2 5.6 18.2 6.6 20 8.4 19.5 9 19.2Q9.2 18 9.8 17.6C7.1 17.3 4.3 16.3 4.3 11.6Q4.3 9.8 5.6 8.6C5.4 8 5 6.9 5.6 5.3 5.7 5.3 6.7 5 9 6.5A12 12 0 0 1 15 6.5C17.3 5 18.3 5.3 18.3 5.3 18.9 6.9 18.5 8 18.3 8.5Q19.7 9.7 19.7 11.7C19.6 16.3 16.8 17.3 14.1 17.6Q15 18 15 19.8V23.1Q14.8 23.7 15.7 23.7A12 12 0 0 0 12 .3" transform="translate(13 8)scale(.66667)" /></svg></g>
     <text class="caption" x="50%" y="21" fill="#25292e"

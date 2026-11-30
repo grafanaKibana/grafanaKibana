@@ -106,35 +106,35 @@
         <h3>AI / Machine Learning</h3>
         <div class="badges">
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#microsoft" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#microsoft" width="14" height="14"/></svg>
             <span>Agent Framework</span>
           </span>
           <span class="badge" style="--edge:#ff3621; --edge-dark:#ff3621; --icon:#ff3621; --icon-dark:#ff3621">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#databricks" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#databricks" width="14" height="14"/></svg>
             <span>RAG</span>
           </span>
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#microsoft" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#microsoft" width="14" height="14"/></svg>
             <span>Extensions.AI</span>
           </span>
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#microsoft" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#microsoft" width="14" height="14"/></svg>
             <span>Semantic Kernel</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
             <span>LLMs</span>
           </span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
             <span>LLM Evaluation</span>
           </span>
           <span class="badge" style="--edge:#0078d4; --edge-dark:#0078d4; --icon:#0078d4; --icon-dark:#0078d4">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-vscazure" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-vscazure" width="14" height="14"/></svg>
             <span>Azure AI Foundry</span>
           </span>
           <span class="badge" style="--edge:#4e9cff; --edge-dark:#4e9cff; --icon:#458be3; --icon-dark:#4e9cff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-luactivity" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#ri-luactivity" width="14" height="14"/></svg>
             <span>Langfuse</span>
           </span>
         </div>

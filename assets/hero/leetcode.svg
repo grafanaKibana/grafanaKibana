@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
   <title id="title">LeetCode</title>
   <style>
-    .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #a75e00 40%, #d1d9e0); stroke-opacity: 1; }
+    .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #a75e00 20%, #d1d9e0); stroke-opacity: 1; }
     .caption { fill: #25292e; }
     .mark { color: #a75e00; }
     .mark { transform: translate(-42px, 8px); }
@@ -11,14 +11,14 @@
       .caption { text-anchor: middle; transform: none; }
     }
     @media (prefers-color-scheme: dark) {
-      .surface { fill: #212830; stroke: color-mix(in srgb, #ffa116 40%, #3d444d); stroke-opacity: 1; }
+      .surface { fill: #212830; stroke: color-mix(in srgb, #ffa116 20%, #3d444d); stroke-opacity: 1; }
       .caption { fill: #f0f6fc; }
       .mark { color: #ffa116; }
     }
-    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #a75e00 40%, #d1d9e0); stroke-opacity: 1; }
+    [id^="light"]:target ~ .art .surface { fill: #f6f8fa; stroke: color-mix(in srgb, #a75e00 20%, #d1d9e0); stroke-opacity: 1; }
     [id^="light"]:target ~ .art .caption { fill: #25292e; }
     [id^="light"]:target ~ .art .mark { color: #a75e00; }
-    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: color-mix(in srgb, #ffa116 40%, #3d444d); stroke-opacity: 1; }
+    [id^="dark"]:target ~ .art .surface { fill: #212830; stroke: color-mix(in srgb, #ffa116 20%, #3d444d); stroke-opacity: 1; }
     [id^="dark"]:target ~ .art .caption { fill: #f0f6fc; }
     [id^="dark"]:target ~ .art .mark { color: #ffa116; }
     .square { display: none; }
@@ -39,11 +39,11 @@
   <desc id="auto-none">System appearance, square corners</desc>
   <desc id="light-none">Light appearance, square corners</desc>
   <desc id="dark-none">Dark appearance, square corners</desc>
-  <!-- Centred vertically, so a button sits level with a taller neighbour in its row. -->
-  <svg class="art" y="calc(50% - 16px)" width="100%" height="32" overflow="hidden">
-    <svg class="tl" width="50%" height="50%"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
-    <svg class="tr" x="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
-    <svg class="bl" y="50%" width="50%" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
+  <!-- Bottom-aligned with a 2px margin, so a button sits level with a taller neighbour in its row. -->
+  <svg class="art" y="calc(100% - 34px)" width="100%" height="32" overflow="hidden">
+    <svg class="tl" width="calc(50% + 1px)" height="calc(50% + 1px)"><rect class="surface round" x="2.5" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y=".5" width="200%" height="200%"/></svg>
+    <svg class="tr" x="50%" width="50%" height="calc(50% + 1px)"><rect class="surface round" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y=".5" width="200%" height="200%"/></svg>
+    <svg class="bl" y="50%" width="calc(50% + 1px)" height="50%"><rect class="surface round" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="2.5" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
     <svg class="br" x="50%" y="50%" width="50%" height="50%"><rect class="surface round" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%" rx="5.5"/><rect class="surface square" x="calc(-100% - 2.5px)" y="calc(-100% - .5px)" width="200%" height="200%"/></svg>
     <g class="mark" color="#a75e00"><svg x="50%" viewBox="13 8 16 16" width="16" height="16" fill="currentColor"><path fill="currentColor" d="M13.5 0A1 1 0 0 0 12.5.4L7.1 6.2 3.3 10.4A5 5 0 0 0 2 12.4L1.9 13A6 6 0 0 0 2 15.3L2.4 16.3A6 6 0 0 0 3.6 18.2L8 22.4A6 6 0 0 0 16 22.4L18.5 19.8Q19 19 18.4 18A1.4 1.4 0 0 0 16.4 18L14 20.5A3 3 0 0 1 9.8 20.4L5.5 16.2A3 3 0 0 1 4.5 13.9L4.8 13.4 5.3 12.2 9 8.2C10.1 7 12.3 6.7 13.6 7.7L17 10.7Q18 11.4 19 10.5A1.4 1.4 0 0 0 18.8 8.5L15.3 5.7Q14 4.7 12.5 4.5L14.5 2.3A1.4 1.4 0 0 0 13.5 0M10.6 12.8A1.4 1.4 0 0 0 9.2 14.2 1.4 1.4 0 0 0 10.6 15.6H20.8A1.4 1.4 0 0 0 22.2 14.2 1.4 1.4 0 0 0 20.8 12.8z" transform="translate(13 8)scale(.66667)" /></svg></g>
     <text class="caption" x="50%" y="21" fill="#25292e"

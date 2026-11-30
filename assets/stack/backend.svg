@@ -66,19 +66,19 @@
         <h3>Backend</h3>
         <div class="badges">
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#dotnet" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#dotnet" width="14" height="14"/></svg>
             <span>.NET</span>
           </span>
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#dotnet" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#dotnet" width="14" height="14"/></svg>
             <span>ASP.NET Web API</span>
           </span>
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#dotnet" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#dotnet" width="14" height="14"/></svg>
             <span>Entity Framework</span>
           </span>
           <span class="badge" style="--edge:#85ea2d; --edge-dark:#85ea2d; --icon:#599d1e; --icon-dark:#85ea2d">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#swagger" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><use href="#swagger" width="14" height="14"/></svg>
             <span>REST API</span>
           </span>
         </div>
