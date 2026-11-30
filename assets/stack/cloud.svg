@@ -18,35 +18,61 @@
       font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     }
     h3 { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; }
-    .badges {
-      flex: 1; display: flex; flex-wrap: wrap; column-gap: 4px; align-content: space-between;
-    }
+    .badges { flex: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; align-content: start; }
     .badge {
-      height: 32px; display: flex; flex: 1 1 0; min-width: max-content;
-      align-items: center; justify-content: center; gap: 4px; padding-inline: 4px;
-      font-size: 14px; line-height: 21px; font-weight: 500; white-space: nowrap;
+      height: 32px; display: flex; min-width: 0; grid-column: span 12;
+      align-items: center; justify-content: center; gap: 4px; padding-inline: 10px;
+      font-size: 12px; line-height: 18px; font-weight: 500; white-space: nowrap;
       color: color-mix(in srgb, var(--edge) 62%, #000000); background: color-mix(in srgb, var(--edge) 12%, #ffffff);
       border: 1px solid transparent; border-radius: 2em;
     }
-    .row-break { display: none; }
-    :is(#wide-light, #wide-dark):target ~ foreignObject .break-wide,
-    :is(#paired-light, #paired-dark):target ~ foreignObject .break-paired,
-    :is(#stacked-light, #stacked-dark):target ~ foreignObject .break-stacked,
-    :is(#phone-light, #phone-dark):target ~ foreignObject .break-phone {
-      display: block; flex: 0 0 100%; height: 0;
-    }
-    @media (max-width: 305px) {
-      .badge { gap: 2px; padding-inline: 2px; }
-      .badge > svg { width: 12px; }
-    }
-    @media (max-width: 250px) {
-      .panel { padding-inline: 6px; }
-      .badge { font-size: 13px; }
-    }
-    .badge svg { flex: none; color: var(--icon); }
+    @media (max-width: 250px) { .panel { padding-inline: 6px; } }
+    .badge svg { flex: none; width: 12px; height: 12px; color: var(--icon); }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .panel { color: #e6edf3; background: #151b23; border-color: #30363d; }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge { color: color-mix(in srgb, var(--edge-dark) 60%, #ffffff); background: color-mix(in srgb, var(--edge-dark) 20%, #0d1117); }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge svg { color: var(--icon-dark); }
+    /* Without a layout fragment, use the wide grid. */
+    .badge:nth-of-type(1) { order: 0; grid-column: span 4; }
+    .badge:nth-of-type(2) { order: 1; grid-column: span 4; }
+    .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    /* wide: rows of 3 + 4 */
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 4; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 4; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    /* paired: rows of 2 + 3 + 2 */
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 6; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 6; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 4; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 4; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 6; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 6; }
+    @media (max-width: 329px) { :is(#paired-light, #paired-dark):target ~ foreignObject .badge { padding-inline: 5px; } }
+    /* stacked: rows of 4 + 3 */
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 1; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 2; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 3; grid-column: span 3; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 4; grid-column: span 4; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 4; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 4; }
+    /* phone: rows of 2 + 3 + 2 */
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 4; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 4; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 4; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 6; }
+    @media (max-width: 277px) { :is(#phone-light, #phone-dark):target ~ foreignObject .badge { padding-inline: 5px; } }
   </style>
   <defs>
     <symbol id="ri-vscazure" viewBox="9 6 12 12">
@@ -84,17 +110,14 @@
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#kubernetes" width="14" height="14"/></svg>
             <span>Kubernetes</span>
           </span>
-          <span aria-hidden="true" class="row-break break-paired break-phone"></span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#vercel" width="14" height="14"/></svg>
             <span>Vercel</span>
           </span>
-          <span aria-hidden="true" class="row-break break-wide break-stacked"></span>
           <span class="badge" style="--edge:#0078d4; --edge-dark:#0078d4; --icon:#0078d4; --icon-dark:#0078d4">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-vscazure" width="14" height="14"/></svg>
             <span>Azure</span>
           </span>
-          <span aria-hidden="true" class="row-break break-paired break-phone"></span>
           <span class="badge" style="--edge:#2496ed; --edge-dark:#2496ed; --icon:#228ddf; --icon-dark:#2496ed">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#docker" width="14" height="14"/></svg>
             <span>Docker</span>

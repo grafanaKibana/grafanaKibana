@@ -17,39 +17,70 @@
       font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     }
     h3 { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; }
-    .badges {
-      flex: 1; display: flex; flex-wrap: wrap; column-gap: 4px; align-content: space-between;
-    }
+    .badges { flex: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; align-content: start; }
     .badge {
-      height: 32px; display: flex; flex: 1 1 0; min-width: max-content;
-      align-items: center; justify-content: center; gap: 4px; padding-inline: 4px;
-      font-size: 14px; line-height: 21px; font-weight: 500; white-space: nowrap;
+      height: 32px; display: flex; min-width: 0; grid-column: span 12;
+      align-items: center; justify-content: center; gap: 4px; padding-inline: 10px;
+      font-size: 12px; line-height: 18px; font-weight: 500; white-space: nowrap;
       color: color-mix(in srgb, var(--edge) 62%, #000000); background: color-mix(in srgb, var(--edge) 12%, #ffffff);
       border: 1px solid transparent; border-radius: 2em;
     }
-    .row-break { display: none; }
-    :is(#wide-light, #wide-dark):target ~ foreignObject .break-wide,
-    :is(#paired-light, #paired-dark):target ~ foreignObject .break-paired,
-    :is(#stacked-light, #stacked-dark):target ~ foreignObject .break-stacked,
-    :is(#phone-light, #phone-dark):target ~ foreignObject .break-phone {
-      display: block; flex: 0 0 100%; height: 0;
-    }
-    @media (max-width: 305px) {
-      .badge { gap: 2px; padding-inline: 2px; }
-      .badge > svg { width: 12px; }
-    }
-    @media (max-width: 250px) {
-      .panel { padding-inline: 6px; }
-      .badge { font-size: 13px; }
-    }
-    .badge svg { flex: none; color: var(--icon); }
+    @media (max-width: 250px) { .panel { padding-inline: 6px; } }
+    .badge svg { flex: none; width: 12px; height: 12px; color: var(--icon); }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .panel { color: #e6edf3; background: #151b23; border-color: #30363d; }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge { color: color-mix(in srgb, var(--edge-dark) 60%, #ffffff); background: color-mix(in srgb, var(--edge-dark) 20%, #0d1117); }
     :is(#wide-dark, #paired-dark, #stacked-dark, #phone-dark):target ~ foreignObject .badge svg { color: var(--icon-dark); }
+    /* Without a layout fragment, use the wide grid. */
+    .badge:nth-of-type(1) { order: 0; grid-column: span 3; }
+    .badge:nth-of-type(2) { order: 1; grid-column: span 3; }
+    .badge:nth-of-type(3) { order: 2; grid-column: span 3; }
+    .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    .badge:nth-of-type(8) { order: 7; grid-column: span 3; }
+    /* wide: rows of 4 + 4 */
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    :is(#wide-light, #wide-dark):target ~ foreignObject .badge:nth-of-type(8) { order: 7; grid-column: span 3; }
+    /* paired: rows of 4 + 4 */
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 3; }
+    :is(#paired-light, #paired-dark):target ~ foreignObject .badge:nth-of-type(8) { order: 7; grid-column: span 3; }
+    /* stacked: rows of 2 + 2 + 2 + 2 */
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 5; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 6; grid-column: span 6; }
+    :is(#stacked-light, #stacked-dark):target ~ foreignObject .badge:nth-of-type(8) { order: 7; grid-column: span 6; }
+    /* phone: rows of 1 + 2 + 1 + 2 + 1 + 1 */
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(1) { order: 0; grid-column: span 12; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(2) { order: 1; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(3) { order: 2; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(4) { order: 3; grid-column: span 12; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(5) { order: 4; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(8) { order: 5; grid-column: span 6; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(6) { order: 6; grid-column: span 12; }
+    :is(#phone-light, #phone-dark):target ~ foreignObject .badge:nth-of-type(7) { order: 7; grid-column: span 12; }
+    @media (max-width: 277px) { :is(#phone-light, #phone-dark):target ~ foreignObject .badge { padding-inline: 5px; } }
   </style>
   <defs>
-    <symbol id="dotnet" viewBox="9 6 12 12">
-      <path fill="currentColor" d="M24 8.8H21.5V16.3H20.1V8.8H17.6V7.5H24zM17.1 16.3H12.3V7.5H17V8.8H13.8V11.3H16.7V12.5H13.7V15.1H17.2zM10.4 16.3H9L4.8 10 4.5 9.4V16.3H3.2V7.5H4.8L8.8 14 9 14.4V7.5H10.4zM1.7 15.6A1 1 0 0 1 1 16.5 1 1 0 0 1 0 15.6 1 1 0 0 1 .9 14.8 1 1 0 0 1 1.7 15.6" transform="matrix(.5 0 0 .5 9 6)"/>
+    <symbol id="microsoft" viewBox="0 0 23 23">
+      <path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/>
+      <path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/>
     </symbol>
     <symbol id="ri-tbbrandopenai" viewBox="9 6 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M11.2 19.4A3.5 3.5 0 0 0 18 18.2V13L12 9.7" transform="matrix(.5 0 0 .5 9 6)"/>
@@ -75,35 +106,29 @@
         <h3>AI / Machine Learning</h3>
         <div class="badges">
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#dotnet" width="14" height="14"/></svg>
-            <span>Microsoft Agent Framework</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#microsoft" width="14" height="14"/></svg>
+            <span>Agent Framework</span>
           </span>
-          <span aria-hidden="true" class="row-break break-phone"></span>
           <span class="badge" style="--edge:#ff3621; --edge-dark:#ff3621; --icon:#ff3621; --icon-dark:#ff3621">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#databricks" width="14" height="14"/></svg>
             <span>RAG</span>
           </span>
-          <span aria-hidden="true" class="row-break break-stacked"></span>
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#dotnet" width="14" height="14"/></svg>
-            <span>Microsoft.<wbr/>Extensions.<wbr/>AI</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#microsoft" width="14" height="14"/></svg>
+            <span>Extensions.AI</span>
           </span>
-          <span aria-hidden="true" class="row-break break-paired break-phone"></span>
           <span class="badge" style="--edge:#512bd4; --edge-dark:#ad93ff; --icon:#512bd4; --icon-dark:#ad93ff">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#dotnet" width="14" height="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#microsoft" width="14" height="14"/></svg>
             <span>Semantic Kernel</span>
           </span>
-          <span aria-hidden="true" class="row-break break-wide break-stacked break-phone"></span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
-            <span>Large Language Models</span>
+            <span>LLMs</span>
           </span>
-          <span aria-hidden="true" class="row-break break-paired break-phone"></span>
           <span class="badge" style="--edge:#6b7280; --edge-dark:#8b949e; --icon:#18181b; --icon-dark:#fafafa">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-tbbrandopenai" width="14" height="14"/></svg>
             <span>LLM Evaluation</span>
           </span>
-          <span aria-hidden="true" class="row-break break-stacked break-phone"></span>
           <span class="badge" style="--edge:#0078d4; --edge-dark:#0078d4; --icon:#0078d4; --icon-dark:#0078d4">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"><use href="#ri-vscazure" width="14" height="14"/></svg>
             <span>Azure AI Foundry</span>

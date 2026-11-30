@@ -126,8 +126,8 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
   media="(prefers-color-scheme: dark)" width="100%" height="122" srcset="./assets/stack/ai-ml.svg?layout=wide-dark#wide-dark"><img
   align="top" width="100%" height="122" src="./assets/stack/ai-ml.svg?layout=wide-light#wide-light" alt="AI / Machine Learning — Microsoft Agent Framework, RAG, Microsoft.Extensions.AI, Semantic Kernel, Large Language Models, LLM Evaluation, Azure AI Foundry, Langfuse"></picture><picture><source
   media="(max-width: 699px), (min-width: 768px) and (max-width: 963px), (min-width: 1012px) and (max-width: 1043px), (min-width: 1248px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
-  media="(prefers-color-scheme: dark)" width="100%" height="158" srcset="./assets/stack/ai-ml.svg?layout=paired-dark#paired-dark"><img
-  align="top" width="100%" height="158" src="./assets/stack/ai-ml.svg?layout=paired-light#paired-light" alt="AI / Machine Learning — Microsoft Agent Framework, RAG, Microsoft.Extensions.AI, Semantic Kernel, Large Language Models, LLM Evaluation, Azure AI Foundry, Langfuse"></picture><picture><source
+  media="(prefers-color-scheme: dark)" width="100%" height="122" srcset="./assets/stack/ai-ml.svg?layout=paired-dark#paired-dark"><img
+  align="top" width="100%" height="122" src="./assets/stack/ai-ml.svg?layout=paired-light#paired-light" alt="AI / Machine Learning — Microsoft Agent Framework, RAG, Microsoft.Extensions.AI, Semantic Kernel, Large Language Models, LLM Evaluation, Azure AI Foundry, Langfuse"></picture><picture><source
   media="(max-width: 442px), (min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="100%" height="194" srcset="./assets/stack/ai-ml.svg?layout=stacked-dark#stacked-dark"><img
   align="top" width="100%" height="194" src="./assets/stack/ai-ml.svg?layout=stacked-light#stacked-light" alt="AI / Machine Learning — Microsoft Agent Framework, RAG, Microsoft.Extensions.AI, Semantic Kernel, Large Language Models, LLM Evaluation, Azure AI Foundry, Langfuse"></picture><picture><source
@@ -138,17 +138,20 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
   media="(prefers-color-scheme: dark)" width="50%" height="122" srcset="./assets/stack/languages.svg?layout=wide-dark#wide-dark"><img
   align="top" width="50%" height="122" src="./assets/stack/languages.svg?layout=wide-light#wide-light" alt="Programming Languages — C#, Python, TypeScript, SQL"></picture><picture><source
   media="(max-width: 442px), (min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
-  media="(prefers-color-scheme: dark)" width="100%" height="86" srcset="./assets/stack/languages.svg?layout=stacked-dark#stacked-dark"><img
-  align="top" width="100%" height="86" src="./assets/stack/languages.svg?layout=stacked-light#stacked-light" alt="Programming Languages — C#, Python, TypeScript, SQL"></picture><picture><source
+  media="(prefers-color-scheme: dark)" width="100%" height="122" srcset="./assets/stack/languages.svg?layout=stacked-dark#stacked-dark"><img
+  align="top" width="100%" height="122" src="./assets/stack/languages.svg?layout=stacked-light#stacked-light" alt="Programming Languages — C#, Python, TypeScript, SQL"></picture><picture><source
   media="(min-width: 443px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="100%" height="122" srcset="./assets/stack/languages.svg?layout=phone-dark#phone-dark"><img
   align="top" width="100%" height="122" src="./assets/stack/languages.svg?layout=phone-light#phone-light" alt="Programming Languages — C#, Python, TypeScript, SQL"></picture><picture><source
   media="(max-width: 699px), (min-width: 768px) and (max-width: 963px), (min-width: 1012px) and (max-width: 1043px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="50%" height="122" srcset="./assets/stack/backend.svg?layout=wide-dark#wide-dark"><img
   align="top" width="50%" height="122" src="./assets/stack/backend.svg?layout=wide-light#wide-light" alt="Backend — .NET, ASP.NET Web API, Entity Framework, REST API"></picture><picture><source
-  media="(min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
+  media="(max-width: 442px), (min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="100%" height="122" srcset="./assets/stack/backend.svg?layout=stacked-dark#stacked-dark"><img
   align="top" width="100%" height="122" src="./assets/stack/backend.svg?layout=stacked-light#stacked-light" alt="Backend — .NET, ASP.NET Web API, Entity Framework, REST API"></picture><picture><source
+  media="(min-width: 443px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
+  media="(prefers-color-scheme: dark)" width="100%" height="158" srcset="./assets/stack/backend.svg?layout=phone-dark#phone-dark"><img
+  align="top" width="100%" height="158" src="./assets/stack/backend.svg?layout=phone-light#phone-light" alt="Backend — .NET, ASP.NET Web API, Entity Framework, REST API"></picture><picture><source
   media="(max-width: 1247px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="50%" height="122" srcset="./assets/stack/data.svg?layout=wide-dark#wide-dark"><img
   align="top" width="50%" height="122" src="./assets/stack/data.svg?layout=wide-light#wide-light" alt="Data — MS SQL Server, PostgreSQL, Elasticsearch, MongoDB, Kafka"></picture><picture><source
@@ -174,17 +177,20 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
   media="(prefers-color-scheme: dark)" width="100%" height="158" srcset="./assets/stack/cloud.svg?layout=phone-dark#phone-dark"><img
   align="top" width="100%" height="158" src="./assets/stack/cloud.svg?layout=phone-light#phone-light" alt="Cloud &amp; DevOps — AWS, Kubernetes, Vercel, Azure, Docker, Argo CD, Jenkins"></picture><picture><source
   media="(max-width: 699px), (min-width: 768px) and (max-width: 963px), (min-width: 1012px) and (max-width: 1043px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
-  media="(prefers-color-scheme: dark)" width="50%" height="158" srcset="./assets/stack/observability.svg?layout=wide-dark#wide-dark"><img
-  align="top" width="50%" height="158" src="./assets/stack/observability.svg?layout=wide-light#wide-light" alt="Observability &amp; CI/CD — Grafana, Prometheus, Kibana, Azure DevOps, GitHub Actions, GitLab CI/CD"></picture><picture><source
-  media="(min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
+  media="(prefers-color-scheme: dark)" width="50%" height="194" srcset="./assets/stack/observability.svg?layout=wide-dark#wide-dark"><img
+  align="top" width="50%" height="194" src="./assets/stack/observability.svg?layout=wide-light#wide-light" alt="Observability &amp; CI/CD — Grafana, Prometheus, Kibana, Azure DevOps, GitHub Actions, GitLab CI/CD"></picture><picture><source
+  media="(max-width: 442px), (min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="100%" height="158" srcset="./assets/stack/observability.svg?layout=stacked-dark#stacked-dark"><img
   align="top" width="100%" height="158" src="./assets/stack/observability.svg?layout=stacked-light#stacked-light" alt="Observability &amp; CI/CD — Grafana, Prometheus, Kibana, Azure DevOps, GitHub Actions, GitLab CI/CD"></picture><picture><source
+  media="(min-width: 443px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
+  media="(prefers-color-scheme: dark)" width="100%" height="194" srcset="./assets/stack/observability.svg?layout=phone-dark#phone-dark"><img
+  align="top" width="100%" height="194" src="./assets/stack/observability.svg?layout=phone-light#phone-light" alt="Observability &amp; CI/CD — Grafana, Prometheus, Kibana, Azure DevOps, GitHub Actions, GitLab CI/CD"></picture><picture><source
   media="(max-width: 699px), (min-width: 768px) and (max-width: 963px), (min-width: 1012px) and (max-width: 1043px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
-  media="(prefers-color-scheme: dark)" width="50%" height="158" srcset="./assets/stack/ai-tools.svg?layout=wide-dark#wide-dark"><img
-  align="top" width="50%" height="158" src="./assets/stack/ai-tools.svg?layout=wide-light#wide-light" alt="AI Development Tools — Claude Code, Claude Design, Codex, Cursor, CodeRabbit, OpenCode, Pi, GitHub Copilot"></picture><picture><source
+  media="(prefers-color-scheme: dark)" width="50%" height="194" srcset="./assets/stack/ai-tools.svg?layout=wide-dark#wide-dark"><img
+  align="top" width="50%" height="194" src="./assets/stack/ai-tools.svg?layout=wide-light#wide-light" alt="AI Development Tools — Claude Code, Claude Design, Codex, Cursor, CodeRabbit, OpenCode, Pi, GitHub Copilot"></picture><picture><source
   media="(max-width: 442px), (min-width: 700px) and (max-width: 767px), (min-width: 964px) and (max-width: 1011px), (min-width: 1044px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
-  media="(prefers-color-scheme: dark)" width="100%" height="158" srcset="./assets/stack/ai-tools.svg?layout=stacked-dark#stacked-dark"><img
-  align="top" width="100%" height="158" src="./assets/stack/ai-tools.svg?layout=stacked-light#stacked-light" alt="AI Development Tools — Claude Code, Claude Design, Codex, Cursor, CodeRabbit, OpenCode, Pi, GitHub Copilot"></picture><picture><source
+  media="(prefers-color-scheme: dark)" width="100%" height="194" srcset="./assets/stack/ai-tools.svg?layout=stacked-dark#stacked-dark"><img
+  align="top" width="100%" height="194" src="./assets/stack/ai-tools.svg?layout=stacked-light#stacked-light" alt="AI Development Tools — Claude Code, Claude Design, Codex, Cursor, CodeRabbit, OpenCode, Pi, GitHub Copilot"></picture><picture><source
   media="(min-width: 443px)" width="0" height="0" srcset="./assets/featured/empty.svg"><source
   media="(prefers-color-scheme: dark)" width="100%" height="194" srcset="./assets/stack/ai-tools.svg?layout=phone-dark#phone-dark"><img
   align="top" width="100%" height="194" src="./assets/stack/ai-tools.svg?layout=phone-light#phone-light" alt="AI Development Tools — Claude Code, Claude Design, Codex, Cursor, CodeRabbit, OpenCode, Pi, GitHub Copilot"></picture>
