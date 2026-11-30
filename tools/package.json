@@ -1,0 +1,13 @@
+{
+  "name": "profile-tools",
+  "private": true,
+  "type": "module",
+  "description": "Design tools for the profile README: hero buttons and Tech Stack layout.",
+  "scripts": {
+    "hero": "node hero-buttons.mjs",
+    "stack": "node stack-layout.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
