@@ -32,15 +32,15 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
 
 <p align="center">
 <a href="https://reshetnik.dev#gh-light-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="./assets/featured/portfolio-light.jpg" width="49%"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/web-portfolio-v2/HEAD/public/projects/web-portfolio-v2/hero.png" alt="Web Portfolio project preview"></picture></a><a href="https://reshetnik.dev#gh-dark-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="./assets/featured/portfolio-dark.jpg" width="49%"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/web-portfolio-v2/HEAD/public/projects/web-portfolio-v2/hero-dark.png" alt="Web Portfolio project preview"></picture></a><picture><source
+  media="(min-width: 960px)" srcset="./assets/featured/portfolio-cover-light.png" width="49%"><img
+  align="top" width="100%" src="./assets/featured/portfolio-light.png" alt="Web Portfolio project preview"></picture></a><a href="https://reshetnik.dev#gh-dark-mode-only"><picture><source
+  media="(min-width: 960px)" srcset="./assets/featured/portfolio-cover-dark.png" width="49%"><img
+  align="top" width="100%" src="./assets/featured/portfolio-dark.png" alt="Web Portfolio project preview"></picture></a><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="1%" height="1"><img
   align="top" src="./assets/featured/empty.svg" width="0%" height="0" alt=""></picture><a href="https://devbook.zip#gh-light-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="https://raw.githubusercontent.com/grafanaKibana/devbook.zip/HEAD/docs/assets/product-captures/hero.png" width="49%"><img
+  media="(min-width: 960px)" srcset="./assets/featured/devbook-light.png" width="49%"><img
   align="top" width="0" src="./assets/featured/empty.svg" alt="DevBook project preview"></picture></a><a href="https://devbook.zip#gh-dark-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="https://raw.githubusercontent.com/grafanaKibana/devbook.zip/HEAD/docs/assets/product-captures/hero-dark.png" width="49%"><img
+  media="(min-width: 960px)" srcset="./assets/featured/devbook-dark.png" width="49%"><img
   align="top" width="0" src="./assets/featured/empty.svg" alt="DevBook project preview"></picture></a><a href="https://reshetnik.dev#gh-light-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/portfolio-card.svg" width="49%" height="108"><img
   align="top" width="100%" height="108" src="./assets/featured/portfolio-card.svg" alt="Web Portfolio. Next.js editorial portfolio, combining typed structured data with local MDX for statically rendered work and writing."></picture></a><a href="https://reshetnik.dev#gh-dark-mode-only"><picture><source
@@ -59,9 +59,9 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="1%" height="1"><img
   align="top" src="./assets/featured/empty.svg" width="100%" height="10" alt=""></picture><a href="https://devbook.zip#gh-light-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/devbook.zip/HEAD/docs/assets/product-captures/hero.png" alt="DevBook project preview"></picture></a><a href="https://devbook.zip#gh-dark-mode-only"><picture><source
+  align="top" width="100%" src="./assets/featured/devbook-light.png" alt="DevBook project preview"></picture></a><a href="https://devbook.zip#gh-dark-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/devbook.zip/HEAD/docs/assets/product-captures/hero-dark.png" alt="DevBook project preview"></picture></a><a href="https://devbook.zip#gh-light-mode-only"><picture><source
+  align="top" width="100%" src="./assets/featured/devbook-dark.png" alt="DevBook project preview"></picture></a><a href="https://devbook.zip#gh-light-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
   align="top" width="100%" height="108" src="./assets/featured/devbook-card.svg" alt="DevBook. Engineering knowledge base authored in Obsidian, published with Quartz, and used for practical .NET retrieval experiments."></picture></a><a href="https://devbook.zip#gh-dark-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
@@ -74,15 +74,15 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
 
 <p align="center">
 <a href="https://obsidian.md/plugins?id=tabsdown#gh-light-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="https://raw.githubusercontent.com/grafanaKibana/obsidian-tabsdown/HEAD/docs/assets/product-captures/hero.png" width="49%"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/obsidian-tabsdown/HEAD/docs/assets/product-captures/hero.png" alt="Tabsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=tabsdown#gh-dark-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="https://raw.githubusercontent.com/grafanaKibana/obsidian-tabsdown/HEAD/docs/assets/product-captures/hero-dark.png" width="49%"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/obsidian-tabsdown/HEAD/docs/assets/product-captures/hero-dark.png" alt="Tabsdown project preview"></picture></a><picture><source
+  media="(min-width: 960px)" srcset="./assets/featured/tabsdown-light.png" width="49%"><img
+  align="top" width="100%" src="./assets/featured/tabsdown-light.png" alt="Tabsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=tabsdown#gh-dark-mode-only"><picture><source
+  media="(min-width: 960px)" srcset="./assets/featured/tabsdown-dark.png" width="49%"><img
+  align="top" width="100%" src="./assets/featured/tabsdown-dark.png" alt="Tabsdown project preview"></picture></a><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="1%" height="1"><img
   align="top" src="./assets/featured/empty.svg" width="0%" height="0" alt=""></picture><a href="https://obsidian.md/plugins?id=colsdown#gh-light-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="https://raw.githubusercontent.com/grafanaKibana/obsidian-colsdown/HEAD/docs/assets/product-captures/hero.png" width="49%"><img
+  media="(min-width: 960px)" srcset="./assets/featured/colsdown-light.png" width="49%"><img
   align="top" width="0" src="./assets/featured/empty.svg" alt="Colsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=colsdown#gh-dark-mode-only"><picture><source
-  media="(min-width: 960px)" srcset="https://raw.githubusercontent.com/grafanaKibana/obsidian-colsdown/HEAD/docs/assets/product-captures/hero-dark.png" width="49%"><img
+  media="(min-width: 960px)" srcset="./assets/featured/colsdown-dark.png" width="49%"><img
   align="top" width="0" src="./assets/featured/empty.svg" alt="Colsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=tabsdown#gh-light-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/tabsdown-card.svg" width="49%" height="108"><img
   align="top" width="100%" height="108" src="./assets/featured/tabsdown-card.svg" alt="Tabsdown. Plugins for accessible, theme-aware tabs in Obsidian with Quartz support."></picture></a><a href="https://obsidian.md/plugins?id=tabsdown#gh-dark-mode-only"><picture><source
@@ -105,9 +105,9 @@ I work on AI systems, backend engineering, and observability-heavy platforms.
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="1%" height="1"><img
   align="top" src="./assets/featured/empty.svg" width="100%" height="10" alt=""></picture><a href="https://obsidian.md/plugins?id=colsdown#gh-light-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/obsidian-colsdown/HEAD/docs/assets/product-captures/hero.png" alt="Colsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=colsdown#gh-dark-mode-only"><picture><source
+  align="top" width="100%" src="./assets/featured/colsdown-light.png" alt="Colsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=colsdown#gh-dark-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
-  align="top" width="100%" src="https://raw.githubusercontent.com/grafanaKibana/obsidian-colsdown/HEAD/docs/assets/product-captures/hero-dark.png" alt="Colsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=colsdown#gh-light-mode-only"><picture><source
+  align="top" width="100%" src="./assets/featured/colsdown-dark.png" alt="Colsdown project preview"></picture></a><a href="https://obsidian.md/plugins?id=colsdown#gh-light-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
   align="top" width="100%" height="108" src="./assets/featured/colsdown-card.svg" alt="Colsdown. Obsidian plugin that turns fenced Markdown into responsive columns and stacks with mobile reflow."></picture></a><a href="https://obsidian.md/plugins?id=colsdown#gh-dark-mode-only"><picture><source
   media="(min-width: 960px)" srcset="./assets/featured/empty.svg" width="0" height="0"><img
