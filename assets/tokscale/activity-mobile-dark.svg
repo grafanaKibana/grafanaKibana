@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width='100%' height="100%" role="img" aria-labelledby="title desc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
   <title id="title">Tokscale token usage</title>
-  <desc id="desc">60,253,135,829 lifetime tokens. Estimated cost $36,990. All-time cost rank #556. Daily tokens from Jun 10, 2026 to Dec 9, 2026, with 154 active days. Weeks start on Sunday. Updated Nov 19, 2026 UTC.</desc>
+  <desc id="desc">60,253,135,829 lifetime tokens. Estimated cost $36,990. All-time cost rank #557. Daily tokens from Jun 11, 2026 to Dec 10, 2026, with 153 active days. Weeks start on Sunday. Updated Nov 19, 2026 UTC.</desc>
   <defs><clipPath id="card"><rect width="100%" height="100%" rx="6"/></clipPath></defs>
   <g clip-path="url(#card)">
   <rect width="100%" height="100%" fill="#0d1117"/>
@@ -20,16 +20,15 @@
   <text fill="#a0aab4" x="16" text-anchor="start" y="21" font-size="12"><tspan class="metric-long">Lifetime tokens</tspan><tspan class="short">Tokens</tspan></text>
   <text fill="#f0f6fc" x="16" text-anchor="start" y="43" font-size="20" font-weight="600">60.25B</text><text fill="#a0aab4" x="100%" dx="-78" text-anchor="end" y="21" font-size="12"><tspan class="metric-long">Estimated cost</tspan><tspan class="short">Est. cost</tspan></text>
   <text fill="#f0f6fc" x="100%" dx="-78" text-anchor="end" y="43" font-size="16" font-weight="600">$36,990</text><text fill="#a0aab4" x="100%" dx="-16" text-anchor="end" y="21" font-size="12">Cost rank</text>
-  <text fill="#f0f6fc" x="100%" dx="-16" text-anchor="end" y="43" font-size="16" font-weight="600">#556</text>
+  <text fill="#f0f6fc" x="100%" dx="-16" text-anchor="end" y="43" font-size="16" font-weight="600">#557</text>
   <text fill="#f0f6fc" x="16" y="80" font-size="14" font-weight="600">Daily tokens</text>
-  <text fill="#a0aab4" x="100%" dx="-16" y="80" text-anchor="end" font-size="12">154 active days</text>
+  <text fill="#a0aab4" x="100%" dx="-16" y="80" text-anchor="end" font-size="12">153 active days</text>
   <text fill="#a0aab4" x="11.111%" dx="12.444" y="97" font-size="12">Jul</text>
 <text fill="#a0aab4" x="25.926%" dx="7.704" y="97" font-size="12">Aug</text>
 <text fill="#a0aab4" x="44.444%" dx="1.778" y="97" font-size="12">Sep</text>
 <text fill="#a0aab4" x="59.259%" dx="-2.963" y="97" font-size="12">Oct</text>
 <text fill="#a0aab4" x="77.778%" dx="-8.889" y="97" font-size="12">Nov</text>
 <defs><pattern id="weeks" width="1" height="1" viewBox="0 0 270 70" preserveAspectRatio="xMinYMin meet">
-<rect class="d1" x="0" y="30" width="8" height="8" rx="2" fill="#234934"/>
 <rect class="d1" x="0" y="40" width="8" height="8" rx="2" fill="#234934"/>
 <rect class="d2" x="0" y="50" width="8" height="8" rx="2" fill="#39744a"/>
 <rect class="d1" x="0" y="60" width="8" height="8" rx="2" fill="#234934"/>
@@ -102,7 +101,7 @@
 <rect class="d1" x="100" y="30" width="8" height="8" rx="2" fill="#234934"/>
 <rect class="d4" x="100" y="40" width="8" height="8" rx="2" fill="#a7d760"/>
 <rect class="d3" x="100" y="50" width="8" height="8" rx="2" fill="#6aa354"/>
-<rect class="d3" x="100" y="60" width="8" height="8" rx="2" fill="#6aa354"/>
+<rect class="d2" x="100" y="60" width="8" height="8" rx="2" fill="#39744a"/>
 <rect class="d2" x="110" y="0" width="8" height="8" rx="2" fill="#39744a"/>
 <rect class="d3" x="110" y="10" width="8" height="8" rx="2" fill="#6aa354"/>
 <rect class="d4" x="110" y="20" width="8" height="8" rx="2" fill="#a7d760"/>
@@ -125,7 +124,7 @@
 <rect class="d0" x="130" y="50" width="8" height="8" rx="2" fill="#212830"/>
 <rect class="d3" x="130" y="60" width="8" height="8" rx="2" fill="#6aa354"/>
 <rect class="d3" x="140" y="0" width="8" height="8" rx="2" fill="#6aa354"/>
-<rect class="d4" x="140" y="10" width="8" height="8" rx="2" fill="#a7d760"/>
+<rect class="d3" x="140" y="10" width="8" height="8" rx="2" fill="#6aa354"/>
 <rect class="d3" x="140" y="20" width="8" height="8" rx="2" fill="#6aa354"/>
 <rect class="d2" x="140" y="30" width="8" height="8" rx="2" fill="#39744a"/>
 <rect class="d1" x="140" y="40" width="8" height="8" rx="2" fill="#234934"/>
@@ -137,7 +136,7 @@
 <rect class="d2" x="150" y="30" width="8" height="8" rx="2" fill="#39744a"/>
 <rect class="d0" x="150" y="40" width="8" height="8" rx="2" fill="#212830"/>
 <rect class="d2" x="150" y="50" width="8" height="8" rx="2" fill="#39744a"/>
-<rect class="d2" x="150" y="60" width="8" height="8" rx="2" fill="#39744a"/>
+<rect class="d1" x="150" y="60" width="8" height="8" rx="2" fill="#234934"/>
 <rect class="d1" x="160" y="0" width="8" height="8" rx="2" fill="#234934"/>
 <rect class="d2" x="160" y="10" width="8" height="8" rx="2" fill="#39744a"/>
 <rect class="d2" x="160" y="20" width="8" height="8" rx="2" fill="#39744a"/>
@@ -212,6 +211,7 @@
 <rect class="d0" x="260" y="10" width="8" height="8" rx="2" fill="#212830"/>
 <rect class="d0" x="260" y="20" width="8" height="8" rx="2" fill="#212830"/>
 <rect class="d0" x="260" y="30" width="8" height="8" rx="2" fill="#212830"/>
+<rect class="d0" x="260" y="40" width="8" height="8" rx="2" fill="#212830"/>
 </pattern></defs>
 <rect x="16" y="104" width="calc(100% - 32px)" height="175" fill="url(#weeks)"/>
   <g transform="translate(0 -29)"><svg y="100%" width="100%" height="24" fill="#a0aab4" font-size="12">
